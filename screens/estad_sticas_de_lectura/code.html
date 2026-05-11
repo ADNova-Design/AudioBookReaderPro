@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#4edea3",
+                        "surface-container-lowest": "#0c0e14",
+                        "on-tertiary-container": "#76ffc2",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "tertiary-fixed": "#6ffbbe",
+                        "background": "#111319",
+                        "on-tertiary": "#003824",
+                        "inverse-surface": "#e2e2eb",
+                        "on-surface-variant": "#ccc3d8",
+                        "inverse-on-surface": "#2e3037",
+                        "on-primary": "#3f008e",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "on-surface": "#e2e2eb",
+                        "surface-container-low": "#191b22",
+                        "secondary-fixed": "#acedff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "primary-fixed": "#eaddff",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface-tint": "#d2bbff",
+                        "on-tertiary-fixed": "#002113",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "secondary-container": "#03b5d3",
+                        "outline-variant": "#4a4455",
+                        "primary-container": "#7c3aed",
+                        "outline": "#958da1",
+                        "primary": "#d2bbff",
+                        "error-container": "#93000a",
+                        "surface-container-high": "#282a30",
+                        "surface-container": "#1e1f26",
+                        "surface-container-highest": "#33343b",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-secondary-fixed": "#001f26",
+                        "inverse-primary": "#732ee4",
+                        "primary-fixed-dim": "#d2bbff",
+                        "surface-bright": "#373940",
+                        "on-background": "#e2e2eb",
+                        "surface-variant": "#33343b",
+                        "on-primary-fixed": "#25005a",
+                        "on-error": "#690005",
+                        "secondary": "#4cd7f6",
+                        "surface-dim": "#111319",
+                        "tertiary-container": "#007650",
+                        "on-secondary-container": "#00424e",
+                        "surface": "#111319",
+                        "on-primary-container": "#ede0ff",
+                        "on-secondary": "#003640"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "margin": "20px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-mono": ["Space Grotesk"],
+                        "caption": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h1": ["Inter"],
+                        "h2": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .gradient-accent {
+            background: linear-gradient(45deg, #7c3aed, #03b5d3);
+        }
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-slate-950/50 backdrop-blur-md border-b border-white/20 shadow-2xl shadow-black/50">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-white/20">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a young male user with a clean, modern aesthetic, set against a blurred studio background with soft ambient lighting. The lighting reflects a cool-toned, high-tech interface vibe with subtle purple and cyan highlights on the skin. The image is crisp and serves as a high-quality profile avatar for a premium digital application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWIUR8U3CC3_c3AQ0GAc28LtR_x9E8uaJUcdfRGsEDnNOmuecGAihlRv9YSU4S3zwn7pXArSk6t-F-l-j7CcNoXJwRw2eHm8O2HIip3V4jzlHLMOOtz0OQrr3xQF2kRflccpen6dtG13oDCbDxNBKnOFUmM1VPLyu6bmAVS0VtbwrLaU5pcFBZaPA1QuJzp-P1JtGnl6H7JSSa0jXSxfFjOvgt8rqD4I7eG8qgOyLR2XVw7lkbaLxQ6rq4UViRdl49NpgE6cqIpJZH"/>
+</div>
+<span class="font-sans text-slate-50 font-bold tracking-tight text-xl font-black text-slate-50 tracking-tighter">AudioBook Pro</span>
+</div>
+<button class="text-violet-400 hover:bg-white/10 transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<main class="pt-24 px-margin max-w-4xl mx-auto space-y-lg">
+<!-- Segmented Control -->
+<div class="glass-panel rounded-full p-1 flex items-center">
+<button class="flex-1 py-2 text-center rounded-full font-label-mono text-label-mono bg-white/10 text-secondary">Semana</button>
+<button class="flex-1 py-2 text-center rounded-full font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface">Mes</button>
+<button class="flex-1 py-2 text-center rounded-full font-label-mono text-label-mono text-on-surface-variant hover:text-on-surface">Año</button>
+</div>
+<!-- Hero Stat: Reading Time -->
+<section class="glass-panel rounded-xl p-md">
+<div class="flex justify-between items-start mb-md">
+<div>
+<h2 class="font-h2 text-h2 text-on-surface">TIEMPO DE LECTURA</h2>
+<p class="font-label-mono text-label-mono text-tertiary">Promedio: 2h 10min/día</p>
+</div>
+<div class="text-right">
+<span class="font-h1 text-h1 text-primary">14h 30m</span>
+</div>
+</div>
+<!-- Bar Chart (7 days) -->
+<div class="flex items-end justify-between h-32 gap-xs px-2 mb-2">
+<div class="flex-1 flex flex-col items-center gap-xs">
+<div class="w-full bg-white/5 rounded-t-sm h-1/2 group hover:bg-secondary transition-colors"></div>
+<span class="font-label-mono text-[10px] text-outline">L</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-xs">
+<div class="w-full bg-white/5 rounded-t-sm h-2/3 group hover:bg-secondary transition-colors"></div>
+<span class="font-label-mono text-[10px] text-outline">M</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-xs">
+<div class="w-full bg-white/5 rounded-t-sm h-1/3 group hover:bg-secondary transition-colors"></div>
+<span class="font-label-mono text-[10px] text-outline">X</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-xs">
+<div class="w-full gradient-accent rounded-t-sm h-full shadow-[0_0_15px_rgba(124,58,237,0.4)]"></div>
+<span class="font-label-mono text-[10px] text-secondary">J</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-xs">
+<div class="w-full bg-white/5 rounded-t-sm h-3/4 group hover:bg-secondary transition-colors"></div>
+<span class="font-label-mono text-[10px] text-outline">V</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-xs">
+<div class="w-full bg-white/5 rounded-t-sm h-1/2 group hover:bg-secondary transition-colors"></div>
+<span class="font-label-mono text-[10px] text-outline">S</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-xs">
+<div class="w-full bg-white/5 rounded-t-sm h-2/3 group hover:bg-secondary transition-colors"></div>
+<span class="font-label-mono text-[10px] text-outline">D</span>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Books Stat Card -->
+<section class="glass-panel rounded-xl p-md flex flex-col justify-between">
+<h2 class="font-h2 text-h2 text-on-surface mb-md">LIBROS</h2>
+<div class="flex items-center gap-lg">
+<div class="relative w-24 h-24 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-white/5" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="60" stroke-width="8"></circle>
+<circle class="text-secondary" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="200" stroke-width="8"></circle>
+</svg>
+<span class="absolute font-h2 text-h2">60</span>
+</div>
+<div class="space-y-sm">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="font-label-mono text-label-mono text-on-surface">12 Completados</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="font-label-mono text-label-mono text-on-surface">3 En progreso</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-white/20"></div>
+<span class="font-label-mono text-label-mono text-on-surface-variant">45 Por leer</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Streak Card -->
+<section class="glass-panel rounded-xl p-md flex flex-col justify-between overflow-hidden relative">
+<div class="absolute -right-4 -top-4 w-24 h-24 gradient-accent blur-3xl opacity-20"></div>
+<div>
+<h2 class="font-h2 text-h2 text-on-surface">RACHA ACTUAL</h2>
+<p class="font-h1 text-h1 text-secondary mt-sm">15 Días</p>
+</div>
+<div class="mt-lg">
+<div class="flex justify-between items-center mb-xs">
+<span class="font-label-mono text-caption text-on-surface-variant">Próximo hito: 30 días</span>
+<span class="font-label-mono text-caption text-secondary">50%</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full gradient-accent w-1/2 rounded-full shadow-[0_0_10px_rgba(3,181,211,0.5)]"></div>
+</div>
+</div>
+</section>
+</div>
+<!-- Achievements Grid -->
+<section>
+<div class="flex justify-between items-center mb-md">
+<h2 class="font-h2 text-h2 text-on-surface">LOGROS DESBLOQUEADOS</h2>
+<span class="font-label-mono text-label-mono text-primary">Ver todos</span>
+</div>
+<div class="grid grid-cols-4 gap-md">
+<!-- Badge 1 -->
+<div class="flex flex-col items-center gap-sm">
+<div class="w-full aspect-square rounded-2xl glass-panel flex items-center justify-center p-md group hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+<span class="font-label-mono text-[10px] text-center uppercase tracking-tighter">Ratón de biblioteca</span>
+</div>
+<!-- Badge 2 -->
+<div class="flex flex-col items-center gap-sm">
+<div class="w-full aspect-square rounded-2xl glass-panel flex items-center justify-center p-md group hover:border-secondary transition-colors">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<span class="font-label-mono text-[10px] text-center uppercase tracking-tighter">Velocista</span>
+</div>
+<!-- Badge 3 (Locked) -->
+<div class="flex flex-col items-center gap-sm opacity-40">
+<div class="w-full aspect-square rounded-2xl glass-panel flex items-center justify-center p-md grayscale">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl">lock</span>
+</div>
+<span class="font-label-mono text-[10px] text-center uppercase tracking-tighter">Noctámbulo</span>
+</div>
+<!-- Badge 4 (Locked) -->
+<div class="flex flex-col items-center gap-sm opacity-40">
+<div class="w-full aspect-square rounded-2xl glass-panel flex items-center justify-center p-md grayscale">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl">lock</span>
+</div>
+<span class="font-label-mono text-[10px] text-center uppercase tracking-tighter">Especialista</span>
+</div>
+</div>
+</section>
+<!-- Recommended for Stats Context -->
+<section class="glass-panel rounded-xl overflow-hidden border border-white/20">
+<div class="p-md border-b border-white/10 flex justify-between items-center">
+<span class="font-label-mono text-label-mono uppercase">Libro más escuchado</span>
+<span class="material-symbols-outlined text-secondary">trending_up</span>
+</div>
+<div class="flex p-md gap-md items-center">
+<div class="w-16 h-20 rounded-lg overflow-hidden flex-shrink-0 shadow-lg">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-contrast book cover featuring a minimalist futuristic city landscape. The design uses deep indigo and vibrant cyan neon lines that glow against a dark background, evoking a sense of sci-fi mystery. The book is presented in a sleek digital format with soft lighting that highlights its crisp edges and premium texture, fitting for a tech-focused audiobook application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtjmbVCqz1OUMApx1PUrW1SOSwsL-a01S3AiTkyWmUSc4SdcHAgplMOEFIlsKmU0_6forX282fXsXjQ1Rg1Ui0uG-RKQqUZ9QVGSOCJ6_DI4cmbsMURwldlwzWBQLiuE1AY6kABA4PJK_srO1nFU8qkbEIlF40YIPzhnMwmjLWbORvmWFfXb9veBgpbE5Kesjq0Esj8TchZVfN9UvCr7ra0oIDD_s5-K9WKASoPkt0ifv7ZbSaUCB5oXOGLUKcFy72VQ5FFRGuDY4L"/>
+</div>
+<div class="flex-1">
+<h3 class="font-h2 text-[18px] leading-tight text-on-surface">Project Hail Mary</h3>
+<p class="font-body-md text-caption text-on-surface-variant">Andy Weir</p>
+<div class="mt-2 flex items-center gap-sm">
+<div class="h-1 flex-1 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[85%]"></div>
+</div>
+<span class="font-label-mono text-[10px]">85%</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/10 backdrop-blur-xl border-t border-white/20 rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.3)]">
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined">home</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Inicio</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined">library_books</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Biblioteca</span>
+</button>
+<button class="flex flex-col items-center justify-center text-cyan-400 bg-white/5 rounded-xl py-1 px-3 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Progreso</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Ajustes</span>
+</button>
+</nav>
+</body></html>

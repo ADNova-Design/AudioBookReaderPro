@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#4edea3",
+                        "surface-container-lowest": "#0c0e14",
+                        "on-tertiary-container": "#76ffc2",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "tertiary-fixed": "#6ffbbe",
+                        "background": "#111319",
+                        "on-tertiary": "#003824",
+                        "inverse-surface": "#e2e2eb",
+                        "on-surface-variant": "#ccc3d8",
+                        "inverse-on-surface": "#2e3037",
+                        "on-surface": "#e2e2eb",
+                        "surface-container-low": "#191b22",
+                        "secondary-fixed": "#acedff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "primary-fixed": "#eaddff",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface-tint": "#d2bbff",
+                        "on-tertiary-fixed": "#002113",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "secondary-container": "#03b5d3",
+                        "outline-variant": "#4a4455",
+                        "primary-container": "#7c3aed",
+                        "outline": "#958da1",
+                        "primary": "#d2bbff",
+                        "error-container": "#93000a",
+                        "surface-container-high": "#282a30",
+                        "surface-container": "#1e1f26",
+                        "surface-container-highest": "#33343b",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-secondary-fixed": "#001f26",
+                        "inverse-primary": "#732ee4",
+                        "primary-fixed-dim": "#d2bbff",
+                        "surface-bright": "#373940",
+                        "on-background": "#e2e2eb",
+                        "surface-variant": "#33343b",
+                        "on-primary-fixed": "#25005a",
+                        "on-error": "#690005",
+                        "secondary": "#4cd7f6",
+                        "surface-dim": "#111319",
+                        "tertiary-container": "#007650",
+                        "on-secondary-container": "#00424e",
+                        "surface": "#111319",
+                        "on-primary-container": "#ede0ff",
+                        "on-secondary": "#003640"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "margin": "20px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-mono": ["Space Grotesk"],
+                        "caption": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h1": ["Inter"],
+                        "h2": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .primary-gradient {
+            background: linear-gradient(45deg, #7c3aed, #03b5d3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #0F1117;
+            color: #e2e2eb;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md antialiased min-h-screen pb-32">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-slate-950/50 backdrop-blur-md border-b border-white/20 shadow-2xl shadow-black/50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-white/20">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="A professional studio portrait of a modern user with a friendly expression. The lighting is soft and cinematic with subtle purple and cyan rim lighting to match the app's aesthetic. The background is a dark, out-of-focus tech environment, emphasizing a premium and personalized digital profile experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLFTSoSh1YKhizf3EFNXyfj7hl9Yqvb8cKfD1iyNs4t1WnhVZQF4So403d-T11d67uWjoy-SI7w2SfcVK48rZkZxTtv6O70Xiu7_6fla0QdjmEVZosRfLjCR51nD-s6uFdy4Pf8he-eU4A2oFQOrS0p6XbqG8-yMX8mBnK7A2Fe_5gvs15kbOEvI3g4KtfcVUWuHPity6ynbgilLFKg2wRFgywOCj8JUZJPVg4TJ91vm8p4XzJQffq-M5p-m4fwI62Ahb6PaGYT3YM"/>
+</div>
+<h1 class="font-sans text-slate-50 font-bold tracking-tight text-xl font-black text-slate-50 tracking-tighter">AudioBook Pro</h1>
+</div>
+<button class="text-violet-400 hover:bg-white/10 transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<main class="pt-20 px-margin space-y-lg">
+<!-- Search & Filter Bar -->
+<div class="flex gap-sm items-center">
+<div class="flex-1 glass-card rounded-xl px-md py-3 flex items-center gap-sm">
+<span class="material-symbols-outlined text-outline text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md text-on-surface placeholder:text-outline w-full" placeholder="Buscar en biblioteca" type="text"/>
+</div>
+<button class="glass-card p-3 rounded-xl text-on-surface active:scale-95 transition-transform">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+<button class="glass-card p-3 rounded-xl text-on-surface active:scale-95 transition-transform">
+<span class="material-symbols-outlined">grid_view</span>
+</button>
+</div>
+<!-- Section: Leyendo Ahora -->
+<section class="space-y-md">
+<div class="flex justify-between items-center">
+<h2 class="font-h2 text-h2 text-on-surface">LEYENDO AHORA</h2>
+<span class="material-symbols-outlined text-outline">expand_more</span>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<!-- Book Card 1 -->
+<div class="glass-card rounded-xl overflow-hidden flex flex-col group">
+<div class="aspect-[3/4] relative">
+<img class="w-full h-full object-cover" data-alt="A high-quality 3D render of a minimalist book cover titled Atomic Habits. The cover features a clean, white background with vibrant orange and blue abstract dots representing small changes. The lighting is dramatic and moody, reflecting a premium dark-mode interface aesthetic with soft neon glows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAery08doQFYk4fHz5okjFq7PH5iiIC0ET7-IJLuVBMj2pZaWJmb6r5PCT-59zZgjNX3Eqbe6acEZ5m8SJxUDbl6QEnJmlftbwC2fvsnb_gEo0B9ASOEw3NqM1kfSEXTsPJSKrasEsaqIgND4V8qHaooPaCoiiN90fr5iOnpvMs4nc0lPppfiGDr-kcFCd-6xMCxwYnFoqp4c8gZ9gt-6gYGod3IqJvMCVUr_lmQsNaobQH4HbK_lyt37BWuPaVM2wcLg96sjAdlnwe"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-2 right-2 glass-card px-2 py-1 rounded text-[10px] font-label-mono text-tertiary">
+                            74%
+                        </div>
+</div>
+<div class="p-md space-y-xs">
+<p class="font-body-md font-bold text-on-surface truncate">Atomic Habits</p>
+<p class="text-caption text-outline truncate">James Clear</p>
+<div class="w-full bg-white/10 h-1 rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-secondary" style="width: 74%"></div>
+</div>
+</div>
+</div>
+<!-- Book Card 2 -->
+<div class="glass-card rounded-xl overflow-hidden flex flex-col">
+<div class="aspect-[3/4] relative">
+<img class="w-full h-full object-cover" data-alt="A sophisticated book cover for Deep Work by Cal Newport. The design is geometric and modern, featuring deep navy and metallic silver elements that signify focus and productivity. The image is presented with a professional photographic quality, fitting perfectly into a high-end glassmorphic UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA1aY8RwE_FTBR-0SjD9YfxiH9Q5tjlp_xOyPhvkAI21GYc3_YyYiIj-TUq8tAQOmwJzW8d_ZzGpjUOr30J3fHIchhgMhVUKl4d7Q0DnUx4uBEmY0f1jB3PNKZ2qsCMb9W58xxUAZIBgLhyEzNCV897Jtu51LnxlZfKVir6Vsl3qQeSemjaRkiXXnd2stERU7eEt1w6GMaSu-i0X8tLMNnsyyiTVyMm9TYwLr6AJxIkXXncGynJdFEmsXiB6zUrvTb69X8gygK8sUU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-2 right-2 glass-card px-2 py-1 rounded text-[10px] font-label-mono text-tertiary">
+                            12%
+                        </div>
+</div>
+<div class="p-md space-y-xs relative">
+<p class="font-body-md font-bold text-on-surface truncate">Deep Work</p>
+<p class="text-caption text-outline truncate">Cal Newport</p>
+<div class="w-full bg-white/10 h-1 rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-secondary" style="width: 12%"></div>
+</div>
+<!-- Contextual Menu Example -->
+<div class="absolute -top-12 right-2 glass-card p-2 rounded-lg shadow-2xl flex flex-col gap-2 z-10 w-32 border border-primary/30">
+<button class="flex items-center gap-2 text-caption py-1 px-2 hover:bg-white/10 rounded">
+<span class="material-symbols-outlined text-[16px]">info</span> Detallles
+                            </button>
+<button class="flex items-center gap-2 text-caption py-1 px-2 hover:bg-white/10 rounded">
+<span class="material-symbols-outlined text-[16px]">drive_file_move</span> Mover
+                            </button>
+<button class="flex items-center gap-2 text-caption py-1 px-2 hover:bg-error/20 text-error rounded">
+<span class="material-symbols-outlined text-[16px]">delete</span> Eliminar
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Completados -->
+<section class="space-y-md">
+<div class="flex justify-between items-center">
+<h2 class="font-h2 text-h2 text-on-surface">COMPLETADOS</h2>
+<span class="material-symbols-outlined text-outline">expand_less</span>
+</div>
+<div class="space-y-sm">
+<!-- Completed Item 1 -->
+<div class="glass-card p-md rounded-xl flex items-center gap-md">
+<div class="w-12 h-16 rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A classic book cover featuring an old leather-bound texture with gold filigree. The setting is a cozy, warm library with soft amber lighting that creates a nostalgic and accomplished mood. The image is crisp and detailed, contrasting beautifully with the sleek glassmorphic container." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByQpmIgTffvsZJ8l-R8LHqeNlEG_5lEvcbQLD-aRamSzBucvava8YeSOUqP_-4_ibLWj-eNx5M83S_7iduTVcUuP_Mv8U-Wo__Bi--N97kBhZreIYg6n--aIFnMQURTqvoQ9C_ZZQnxckPJnAh_zGwszc4KY0qr2G7Lt32LVFnExy4LmSN-8AuuF04S1VKivDjb_nAv9WNfuYgcOAZFdxVpik-6rDNDVCq5_Avd1fuctSFaYBmLgKCDgQV8P00M-TKu3M-mOnGfRVB"/>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-md font-bold text-on-surface truncate">El Alquimista</p>
+<p class="text-caption text-tertiary">Completado el 12 Oct 2023</p>
+</div>
+<span class="material-symbols-outlined text-tertiary">check_circle</span>
+</div>
+<!-- Completed Item 2 -->
+<div class="glass-card p-md rounded-xl flex items-center gap-md opacity-80">
+<div class="w-12 h-16 rounded overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="An artistic book cover with abstract vibrant watercolor strokes in shades of violet and teal. The design represents creativity and flow. The overall mood is serene and sophisticated, aligned with the dark mode sanctuary aesthetic of the audiobook application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTYBDuwZZGHTAwvzOZ9AIhGWJVcrSN4PLmr1RMedz5rPqXCEz50JYJeeX-Z9wzzIyHHcwX4y6rUMHXYpl91Nr2v6Cm_8rktSdkNAe56-nA2R4Ezmdcbepwd4Qs_AbZXeH8ldZ3PxBU-0COI50NHWffbSHdJsG6dgeuPbG-3wcFyUgUenuB-VxDWxtdmzZ80iquEhYszfrRROQzx27RrFMSFRCu4dLxxAVc_9IeIJ7INAM4rbUdh7Cqw6t6LCZ1dv1Bzmr24bvPHFzB"/>
+</div>
+<div class="flex-1 min-w-0">
+<p class="font-body-md font-bold text-on-surface truncate">Creatividad, Inc.</p>
+<p class="text-caption text-tertiary">Completado el 05 Sep 2023</p>
+</div>
+<span class="material-symbols-outlined text-tertiary">check_circle</span>
+</div>
+</div>
+</section>
+<!-- Section: Por Leer -->
+<section class="space-y-md">
+<div class="flex justify-between items-center">
+<h2 class="font-h2 text-h2 text-on-surface">POR LEER</h2>
+<span class="material-symbols-outlined text-outline">expand_more</span>
+</div>
+<div class="flex gap-gutter overflow-x-auto pb-4 no-scrollbar">
+<div class="flex-shrink-0 w-28 aspect-[3/4] rounded-lg overflow-hidden glass-card">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="A modern sci-fi book cover with neon light accents and a futuristic silhouette against a starry backdrop. The color palette uses deep indigos and electric cyans. The image conveys a sense of wonder and impending adventure, designed to stand out in a digital book list." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJKwdUPZcn3eujzI7hRM0Vq9VL8tfOWJoQv4Nug5dSCkeg8fsKqJBPUyvezFu_dXyK_qRi31WmMnNrSFyFnYpbW2UYtRynK_VimwN3Os10i6pOJ17r_6ppFm4TM-clDGXJU4U0fx_oj2x2vmyZPReUNwq6vCunCVbTSMwXiGXNtca85KX4Us3wlWKwdXTQ7vo_dLcI-sMkQQXtJeg34r2wEJ4D0__Czq2g661Zcm0DTNKoNtiy5WnKsbMXSE_9xP5UGHLCVoeFmEB4"/>
+</div>
+<div class="flex-shrink-0 w-28 aspect-[3/4] rounded-lg overflow-hidden glass-card">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="A minimalist non-fiction book cover featuring a single, perfectly rendered 3D lightbulb in a glass-like material. The background is a gradient of deep purples. The visual style is clean and intellectual, suggesting high-value knowledge and clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXz3QNDyibBgwVcVgKoIeA28cJZF7DhTVmL597fZ9NYhNPCXdiYuZtAesRIkWPq-Nx0v1qr1bR2hX7kNjIvnt1mglCh1MU4UDY1Ucp0D--FPuKdEYaZms0SSCQ8wirR_KQtRRvnrqeflZG5uaNo-SedLn7bW3lHsT_UZXRj0K3neL_SeMQbmcKpo5zrtEG63BiPYltWrsVzpj3D8vztGgbqz_kver6YlV-3iilKHPCUDmBbh61My2_le_YA0TvoHTlKiqaKO6zqIVM"/>
+</div>
+<div class="flex-shrink-0 w-28 aspect-[3/4] rounded-lg overflow-hidden glass-card">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all" data-alt="A historical fiction book cover showing a silhouette of a traveler on a mountain ridge during a dramatic sunset. The lighting is golden and warm, casting long shadows. This evokes a sense of journey and narrative depth, presented with professional digital painting quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKqxq7RbTedJSZ1lhaGGOxWMKtq9Yfb-5hnioa6ZyHclCqpDg3Aucpt7K42L7IGw7VarKlxR6UFeLhiVPqAa_6F0Amj-hYvwuJGiWK-nCMXw3ZSW10maQ239AJ9W3ebMdBcKKzoozAb_8aQHvuPnq6eEnWdPHSN7hDsySv5Np4BBaZhOIxABfoQHvV3Cbkdk13AjGEXA9C25FpF9pCZRPTJUfTS-1Wp7nobGcGowf-QJrQgBY0772OzBnA57uQOuhActGuisHy9ARO"/>
+</div>
+</div>
+</section>
+<!-- Create Folder Option -->
+<button class="w-full py-lg flex items-center justify-center gap-sm text-secondary border border-dashed border-white/20 rounded-2xl hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined">create_new_folder</span>
+<span class="font-label-mono uppercase tracking-widest text-sm">Crear carpeta</span>
+</button>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/10 backdrop-blur-xl border-t border-white/20 rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.3)]">
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-cyan-400 bg-white/5 rounded-xl py-1 px-3 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">library_books</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Biblioteca</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Progreso</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Ajustes</span>
+</a>
+</nav>
+<!-- Contextual FAB (Hidden on this specific library screen according to rules, but kept as placeholder logic if needed) -->
+<!-- The library screen is a primary destination, however the prompt mentions 'Crear carpeta' as a bottom option rather than a floating action. -->
+</body></html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#4edea3",
+                        "surface-container-lowest": "#0c0e14",
+                        "on-tertiary-container": "#76ffc2",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "tertiary-fixed": "#6ffbbe",
+                        "background": "#111319",
+                        "on-tertiary": "#003824",
+                        "inverse-surface": "#e2e2eb",
+                        "on-surface-variant": "#ccc3d8",
+                        "inverse-on-surface": "#2e3037",
+                        "on-primary": "#3f008e",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "on-surface": "#e2e2eb",
+                        "surface-container-low": "#191b22",
+                        "secondary-fixed": "#acedff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "primary-fixed": "#eaddff",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface-tint": "#d2bbff",
+                        "on-tertiary-fixed": "#002113",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "secondary-container": "#03b5d3",
+                        "outline-variant": "#4a4455",
+                        "primary-container": "#7c3aed",
+                        "outline": "#958da1",
+                        "primary": "#d2bbff",
+                        "error-container": "#93000a",
+                        "surface-container-high": "#282a30",
+                        "surface-container": "#1e1f26",
+                        "surface-container-highest": "#33343b",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-secondary-fixed": "#001f26",
+                        "inverse-primary": "#732ee4",
+                        "primary-fixed-dim": "#d2bbff",
+                        "surface-bright": "#373940",
+                        "on-background": "#e2e2eb",
+                        "surface-variant": "#33343b",
+                        "on-primary-fixed": "#25005a",
+                        "on-error": "#690005",
+                        "secondary": "#4cd7f6",
+                        "surface-dim": "#111319",
+                        "tertiary-container": "#007650",
+                        "on-secondary-container": "#00424e",
+                        "surface": "#111319",
+                        "on-primary-container": "#ede0ff",
+                        "on-secondary": "#003640"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "margin": "20px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-mono": ["Space Grotesk"],
+                        "caption": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h1": ["Inter"],
+                        "h2": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .gradient-brand {
+            background: linear-gradient(45deg, #7c3aed, #03b5d3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-dim text-on-surface font-body-md min-h-screen pb-32">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-slate-950/50 backdrop-blur-md border-b border-white/20 shadow-2xl shadow-black/50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="User" data-alt="A detailed profile avatar portrait of a modern digital user, styled as a minimalist 3D character icon. The character has soft, neutral features and is set against a vibrant violet and cyan gradient background. The lighting is cinematic and high-contrast, matching a premium dark mode UI aesthetic with subtle glassmorphism textures in the surroundings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk1gvMs31-rcE5bNJ-G7mq0EwHKfMnmwx7kfyokLfTmEOdToGA-u1YaaDmfLpPUKrD9f7_GrHess-CKw3Ig3OXzi0U2sR3Eup1LOPIhDWCfT0f6Btq6ToekY75zXrpCLSTgzzipS0FZnllJRW1FJ7B_mUIDJAl-BD1BwLeYuTy70tyHiNhL9oPEpFUcGHAmv6Dqgk9QlFZezj1B034SdnWNM2TddxmfR7LPSHBkotLEB5taO075D8d9Ga8KgnPtnn3D9B6LErA7ZQt"/>
+</div>
+<h1 class="font-sans text-slate-50 font-bold tracking-tight text-xl tracking-tighter">AudioBook Pro</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-400 hover:bg-white/10 transition-colors p-2 rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-margin max-w-4xl mx-auto space-y-12">
+<!-- SECTION A: SELECCIÓN -->
+<section>
+<header class="mb-6">
+<h2 class="font-h2 text-h2 text-primary tracking-tight">Agregar Libro</h2>
+<p class="text-on-surface-variant text-body-md">Selecciona el origen de tu nuevo audiolibro</p>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<button class="glass p-8 rounded-xl flex flex-col items-center gap-4 hover:bg-white/10 transition-all group active:scale-95">
+<div class="w-16 h-16 rounded-2xl bg-primary/20 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">photo_library</span>
+</div>
+<span class="font-label-mono text-label-mono">Galería</span>
+</button>
+<button class="glass p-8 rounded-xl flex flex-col items-center gap-4 hover:bg-white/10 transition-all group active:scale-95">
+<div class="w-16 h-16 rounded-2xl bg-secondary/20 flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">folder_open</span>
+</div>
+<span class="font-label-mono text-label-mono">Almacenamiento</span>
+</button>
+<button class="glass p-8 rounded-xl flex flex-col items-center gap-4 hover:bg-white/10 transition-all group active:scale-95">
+<div class="w-16 h-16 rounded-2xl bg-tertiary/20 flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl">link</span>
+</div>
+<span class="font-label-mono text-label-mono">URL</span>
+</button>
+</div>
+</section>
+<!-- SECTION B: PROCESANDO -->
+<section class="glass rounded-2xl p-xl relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 gradient-brand opacity-50"></div>
+<div class="flex flex-col items-center text-center py-8">
+<!-- Spinner -->
+<div class="relative w-20 h-20 mb-6">
+<div class="absolute inset-0 border-4 border-white/10 rounded-full"></div>
+<div class="absolute inset-0 border-4 border-t-secondary border-r-transparent border-b-transparent border-l-transparent rounded-full animate-spin"></div>
+<div class="absolute inset-2 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary text-3xl">auto_stories</span>
+</div>
+</div>
+<h3 class="font-h2 text-h2 mb-2">Procesando archivo</h3>
+<p class="text-on-surface-variant font-label-mono mb-8">Extrayendo texto...</p>
+<!-- Progress Bar -->
+<div class="w-full max-w-md">
+<div class="flex justify-between mb-2 px-1">
+<span class="font-label-mono text-xs text-secondary">64%</span>
+<span class="font-label-mono text-xs text-on-surface-variant">2.4 MB / 4.1 MB</span>
+</div>
+<div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full gradient-brand w-[64%] rounded-full shadow-[0_0_12px_rgba(3,181,211,0.5)]"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION C: VISTA PREVIA -->
+<section class="glass rounded-2xl p-xl">
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Cover Preview -->
+<div class="flex-shrink-0 w-full md:w-56 space-y-4">
+<div class="aspect-[3/4] glass rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="A high-resolution, artistic book cover featuring abstract celestial patterns in deep indigo and shimmering gold. The style is modern and minimalist, evoking a sense of cosmic mystery and intelligence. Soft glowing accents of cyan and violet highlights catch the light, perfectly aligning with a premium dark-themed UI library aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwJD-SgmZjoaUHY7hxIexY_EYuNILnOJ4XIxe60z8o_BhZ4wSakbxwL6mT883e11NxTLxx5LlfhdS7zHymXiOKhSJVRVdgnNiXpPusLfth22S1py65hc_nR2BxBRzB0XOesE3EJHhVPO2IEITKSRWhmDhO1bsNnckwVxYWfmadgiwoyFreTuc-Od14lB2GIYcGt_2tV3K0CIgbD3ckutmpbA0ay2apqQDgfVFzklDhEyI1yGPQMdtIXEur1hD54VJ0rAKyoLAhW6tj"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined text-white text-4xl">edit</span>
+</div>
+</div>
+<button class="w-full py-2 px-4 glass rounded-lg text-sm font-label-mono flex items-center justify-center gap-2 hover:bg-white/10 transition-all">
+<span class="material-symbols-outlined text-lg">image_search</span>
+                        Cambiar portada
+                    </button>
+</div>
+<!-- Form Fields -->
+<div class="flex-grow space-y-6">
+<div class="space-y-2">
+<label class="font-label-mono text-xs text-secondary uppercase tracking-widest">Título del Libro</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition-colors text-body-lg font-h2" type="text" value="El Eco de las Estrellas"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-mono text-xs text-secondary uppercase tracking-widest">Autor</label>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-primary transition-colors text-body-md" type="text" value="Elena Vance"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="space-y-2">
+<label class="font-label-mono text-xs text-secondary uppercase tracking-widest">Idioma</label>
+<div class="relative">
+<select class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 appearance-none focus:outline-none focus:border-primary transition-colors cursor-pointer">
+<option class="bg-surface-dim">Español (ES)</option>
+<option class="bg-surface-dim">English (US)</option>
+<option class="bg-surface-dim">Français (FR)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-mono text-xs text-secondary uppercase tracking-widest">Categoría</label>
+<div class="relative">
+<select class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 appearance-none focus:outline-none focus:border-primary transition-colors cursor-pointer">
+<option class="bg-surface-dim">Ciencia Ficción</option>
+<option class="bg-surface-dim">Misterio</option>
+<option class="bg-surface-dim">Biografía</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="mt-12 flex flex-col sm:flex-row items-center justify-end gap-4 border-t border-white/10 pt-8">
+<button class="w-full sm:w-auto px-8 py-3 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-white/5 transition-colors font-label-mono">
+                    Cancelar
+                </button>
+<button class="w-full sm:w-auto px-10 py-3 rounded-full gradient-brand text-white font-bold tracking-tight shadow-xl shadow-primary/20 hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">check_circle</span>
+                    Importar Libro
+                </button>
+</div>
+</section>
+</main>
+<!-- Navigation Drawer (Side for desktop feel) -->
+<aside class="hidden lg:flex fixed inset-y-0 left-0 z-[60] flex flex-col p-6 w-80 bg-slate-950/80 backdrop-blur-2xl border-r border-white/20 divide-y divide-white/10">
+<div class="pb-6">
+<h3 class="text-lg font-bold text-cyan-400 font-label-mono mb-4">Opciones de Lectura</h3>
+<nav class="space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-gradient-to-r from-violet-600/20 to-cyan-600/20 text-slate-50 border-l-4 border-violet-500 font-mono text-sm tracking-tighter" href="#">
+<span class="material-symbols-outlined">record_voice_over</span> Voz
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-white/5 font-mono text-sm tracking-tighter transition-all" href="#">
+<span class="material-symbols-outlined">speed</span> Velocidad
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-white/5 font-mono text-sm tracking-tighter transition-all" href="#">
+<span class="material-symbols-outlined">timer</span> Temporizador
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-white/5 font-mono text-sm tracking-tighter transition-all" href="#">
+<span class="material-symbols-outlined">menu_book</span> Modo Lectura
+                </a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-white/5 font-mono text-sm tracking-tighter transition-all" href="#">
+<span class="material-symbols-outlined">bookmark</span> Marcadores
+                </a>
+</nav>
+</div>
+</aside>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/10 backdrop-blur-xl border-t border-white/20 rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.3)] md:hidden">
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">home</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-cyan-400 bg-white/5 rounded-xl py-1 px-3 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">library_books</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Biblioteca</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Progreso</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Ajustes</span>
+</div>
+</nav>
+</body></html>

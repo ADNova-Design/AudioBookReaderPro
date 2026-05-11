@@ -1,0 +1,13 @@
+change_id: AudioBookMVP
+status: active
+phase: apply
+last_updated: '2025-02-14'
+summary: Transformación de prototipos HTML/Tailwind en aplicación Android nativa con Kotlin/Compose, Glassmorphism y TTS.
+progress:
+  proposal: completed
+  specs: completed
+  design: completed
+  tasks: in-progress
+  apply: in-progress
+  verify: pending
+  archive: pending

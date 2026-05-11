@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#4edea3",
+                        "surface-container-lowest": "#0c0e14",
+                        "on-tertiary-container": "#76ffc2",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "tertiary-fixed": "#6ffbbe",
+                        "background": "#111319",
+                        "on-tertiary": "#003824",
+                        "inverse-surface": "#e2e2eb",
+                        "on-surface-variant": "#ccc3d8",
+                        "inverse-on-surface": "#2e3037",
+                        "on-primary": "#3f008e",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "on-surface": "#e2e2eb",
+                        "surface-container-low": "#191b22",
+                        "secondary-fixed": "#acedff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "primary-fixed": "#eaddff",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface-tint": "#d2bbff",
+                        "on-tertiary-fixed": "#002113",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "secondary-container": "#03b5d3",
+                        "outline-variant": "#4a4455",
+                        "primary-container": "#7c3aed",
+                        "outline": "#958da1",
+                        "primary": "#d2bbff",
+                        "error-container": "#93000a",
+                        "surface-container-high": "#282a30",
+                        "surface-container": "#1e1f26",
+                        "surface-container-highest": "#33343b",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-secondary-fixed": "#001f26",
+                        "inverse-primary": "#732ee4",
+                        "primary-fixed-dim": "#d2bbff",
+                        "surface-bright": "#373940",
+                        "on-background": "#e2e2eb",
+                        "surface-variant": "#33343b",
+                        "on-primary-fixed": "#25005a",
+                        "on-error": "#690005",
+                        "secondary": "#4cd7f6",
+                        "surface-dim": "#111319",
+                        "tertiary-container": "#007650",
+                        "on-secondary-container": "#00424e",
+                        "surface": "#111319",
+                        "on-primary-container": "#ede0ff",
+                        "on-secondary": "#003640"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "margin": "20px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-mono": ["Space Grotesk"],
+                        "caption": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h1": ["Inter"],
+                        "h2": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.10);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.20);
+        }
+        .hero-gradient {
+            background: linear-gradient(to top, #111319 0%, rgba(17, 19, 25, 0.4) 50%, transparent 100%);
+        }
+        .primary-gradient {
+            background: linear-gradient(45deg, #7c3aed, #03b5d3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-slate-950/50 backdrop-blur-md border-b border-white/20 shadow-2xl shadow-black/50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-violet-400" data-icon="menu">menu</span>
+<h1 class="text-xl font-black text-slate-50 tracking-tighter">AudioBook Pro</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:bg-white/10 transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined text-slate-400" data-icon="search">search</span>
+</button>
+<div class="w-8 h-8 rounded-full border border-white/20 overflow-hidden">
+<img alt="Avatar" data-alt="A professional headshot of a young man with a friendly expression, set against a soft-focus office background. The lighting is bright and modern, consistent with a premium technology application aesthetic. The image features high contrast and rich details in the facial features and skin texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB09NuLscZEU20S-EnkK3Xbw0c9yKfKIKX4tOdpEZCLKHLdw0ROV8HWVs_lVjnTWuETvuP_X_cLxdN7cQbtHR7kYPmj9BNFLrZeCiWucaNx4Y7aom32apjnp8Uv_cwEq3nQVPgDsLkmHYf_H9FPr8W5NUHwSXNweGHWnLsfXYz3T-k9uwfsXRj0mU9trZMNp8WREx4sDbfGV0sumtcTMa-f-CGeHEHOR-KL86sdmmwu5kvpaci8RNrT7OwPaSYUao-6mlhZ9VIK17eP"/>
+</div>
+</div>
+</header>
+<main class="w-full">
+<!-- Hero Section -->
+<section class="relative w-full h-[400px] overflow-hidden">
+<img alt="Libro de Arte Digital" class="w-full h-full object-cover" data-alt="An immersive digital artwork featuring swirling nebulae and distant galaxies in deep shades of violet, cyan, and obsidian black. The scene is illuminated by the intense glow of a central star cluster, creating a dramatic high-contrast aesthetic with sharp light rays. The visual style is futuristic and ethereal, suggesting a high-concept sci-fi narrative environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn525ougFx3stlP05iVBrd6tUMz38DRI1YkhJy_24H2zpBXRjcwwLtJhQrjtx5eqtqWHXUo3aQhlBr94eFEn338nu5DiZMeKfiljFGWc6HWSr59U4U5WvalV4fRWvVAAmB67K1AZ1NiTnvS5vYkaKMpIMzvLmqOZrUF9wU041rSnc0KrGplpwhAIvVDnu9THhO14IC0LNrx73d0Rin8HNPLNu87RatMKipQIOkqeS6zKfouWK9AzoPIKjBP6PC_NeU9_fPngipaREv"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="absolute bottom-0 left-0 w-full p-margin z-10">
+<p class="font-label-mono text-secondary uppercase mb-2">Ciencia Ficción • Best Seller</p>
+<h2 class="font-h1 text-h1 text-white mb-1">El Susurro de las Sombras</h2>
+<p class="font-body-lg text-on-surface-variant opacity-90">Por Elena Sterling</p>
+</div>
+</section>
+<!-- Stats Grid -->
+<section class="px-margin py-lg grid grid-cols-3 gap-xs text-center border-b border-white/10">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-tertiary mb-1" data-icon="calendar_today">calendar_today</span>
+<span class="font-label-mono text-caption text-on-surface-variant">2021</span>
+</div>
+<div class="flex flex-col items-center border-x border-white/10">
+<span class="material-symbols-outlined text-secondary mb-1" data-icon="description">description</span>
+<span class="font-label-mono text-caption text-on-surface-variant">320 Págs</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary mb-1" data-icon="menu_book">menu_book</span>
+<span class="font-label-mono text-caption text-on-surface-variant">12 Caps</span>
+</div>
+</section>
+<!-- Rating & Progress Card -->
+<section class="px-margin py-lg">
+<div class="glass-panel rounded-2xl p-md flex flex-col gap-lg">
+<!-- Rating -->
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star_half">star_half</span>
+</div>
+<span class="font-label-mono text-on-surface">4.5 / 5</span>
+</div>
+<span class="text-caption text-on-surface-variant">1.2k reseñas</span>
+</div>
+<!-- Progress -->
+<div class="space-y-sm">
+<div class="flex justify-between items-end">
+<span class="font-h2 text-lg text-primary">45% completado</span>
+<span class="font-label-mono text-caption text-secondary">12 hrs restantes</span>
+</div>
+<div class="w-full h-2 bg-white/10 rounded-full overflow-hidden">
+<div class="h-full primary-gradient w-[45%]"></div>
+</div>
+<div class="flex items-center gap-2 text-caption text-on-surface-variant italic">
+<span class="material-symbols-outlined text-[14px]" data-icon="history">history</span>
+<span>Última lectura: Hace 2 horas</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Description -->
+<section class="px-margin py-lg space-y-md">
+<h3 class="font-h2 text-h2">Resumen</h3>
+<div class="glass-panel p-md rounded-2xl">
+<p class="text-body-md text-on-surface-variant leading-relaxed mb-4">
+                    En un futuro donde el silencio es la moneda más valiosa, una joven criptógrafa descubre una señal antigua que desafía las leyes de la física cuántica. Lo que comienza como una anomalía técnica pronto se revela como el primer contacto de una civilización que ya no existe.
+                </p>
+<p class="text-body-md text-on-surface-variant leading-relaxed">
+                    Sterling teje una narrativa magistral sobre la soledad, la memoria y el eco que nuestras acciones dejan en el tejido del tiempo. Un audiolibro imprescindible para los amantes de la ciencia ficción filosófica.
+                </p>
+</div>
+</section>
+<!-- Actions -->
+<section class="px-margin py-lg space-y-md">
+<button class="w-full primary-gradient h-14 rounded-xl flex items-center justify-center gap-3 shadow-lg active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+<span class="font-label-mono text-white font-bold uppercase tracking-wider">Continuar lectura</span>
+</button>
+<div class="grid grid-cols-2 gap-gutter">
+<button class="glass-panel h-12 rounded-xl flex items-center justify-center gap-2 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-secondary" data-icon="create_new_folder">create_new_folder</span>
+<span class="font-label-mono text-on-surface text-sm">Colección</span>
+</button>
+<div class="flex gap-2">
+<button class="glass-panel flex-1 h-12 rounded-xl flex items-center justify-center active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="share">share</span>
+</button>
+<button class="glass-panel flex-1 h-12 rounded-xl flex items-center justify-center active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-error" data-icon="delete_outline">delete_outline</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Recommendations -->
+<section class="py-lg space-y-md">
+<h3 class="px-margin font-h2 text-h2 uppercase tracking-tight">Recomendaciones Similares</h3>
+<div class="flex overflow-x-auto gap-gutter px-margin pb-4 scrollbar-hide">
+<div class="min-w-[140px] space-y-sm">
+<div class="aspect-[2/3] rounded-xl overflow-hidden glass-panel shadow-xl">
+<img alt="Recomendación 1" class="w-full h-full object-cover" data-alt="A vintage book cover design with intricate gold foil patterns on deep mahogany leather. The lighting is dramatic, highlighting the texture of the worn leather and the reflective quality of the metallic gold. The composition is focused and central, creating a sense of history, mystery, and premium antique value." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCohkb-bRNixbQr7KnftpdiWfEzqfsQFS7snpMNigB5OyoiykZfJZYtEdsGuvk-E0evJoSZEJz4VDZMfbiiDRNx3QpZg4D6rPnaCXsuHV6cQTzqppmAcR-VZHSrzNrEs7i4DFdeSSIt-sy9za25A9yx0Lp51qsQH1DF8ol-xoKu_2oNYgT23qjUGr4zbm4PSIyeYfIjrs-boBP3hu3ooq1h62HPN7ryYVX2EtwxO0B7xSoXAt8GgVsNcKHK4skPdotKouuYhcAP1bYw"/>
+</div>
+<p class="font-label-mono text-xs text-center line-clamp-1">Ecos del Vacío</p>
+</div>
+<div class="min-w-[140px] space-y-sm">
+<div class="aspect-[2/3] rounded-xl overflow-hidden glass-panel shadow-xl">
+<img alt="Recomendación 2" class="w-full h-full object-cover" data-alt="A high-contrast, minimalist digital art piece depicting a solitary lighthouse amidst a storm of abstract geometric waves. The color palette is restricted to neon cyan, deep navy, and sharp white highlights. The mood is atmospheric and brooding, representing a modern interpretative style for a suspenseful literary theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAG8ZO7rOM8aBgx1dno6OYC47mY6r7Fk1LissjKpFENNjNmXRcHMBFpBhZSJlw6BIkPePUXyrfuk1Q5jYDYVeOZ4QHxL3FOOjYlmtIQKggegTLc2gFL6cuSn4P54mcfcBs0crID3ewR8UH49rXwuox3DmBoZicFrG2btoCMNhKRtW9g-GGqz1L5morUeRv7yofqvwDc6IITTeDI7IJpdkJIawJ9X3m-fjlob4N4LtQA2SmVZvsOC3WE_eJRJ0Ybjw168YwkrvmhoLpb"/>
+</div>
+<p class="font-label-mono text-xs text-center line-clamp-1">Marea Estelar</p>
+</div>
+<div class="min-w-[140px] space-y-sm">
+<div class="aspect-[2/3] rounded-xl overflow-hidden glass-panel shadow-xl">
+<img alt="Recomendación 3" class="w-full h-full object-cover" data-alt="A conceptual 3D render of a futuristic glass sphere containing a miniature forest ecosystem, glowing with bioluminescent plants. The background is a stark, dark gradient that makes the vivid greens and purples of the forest pop. The visual aesthetic is clean, tech-forward, and highly detailed, suggesting a story about nature and technology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqws4YKLtL2TBJY0iaqF7iFTnKKY9oGknzK1r-_SDdx6E5uejYXRdHRgq3VdV1bZlHGJGQWCU9aPyGyfpeQ24N6GxPhNCmAZTp-ZnGDHG548YoiM18GgpJtOYAcFm1lkfmrsY-N4UuaAnT7hQPLI29Yu3op5MSjU0pj4eXDO4HA4T5RqX9VxK6WYDYHj3MNl_akXl2PFRmvb5MZDjuPQkxDnttNzu-T1hGUuIz32oBwvtNthvN5Vdxx0drMxRdLuYrMRvFCsTHoKx0"/>
+</div>
+<p class="font-label-mono text-xs text-center line-clamp-1">Sinfonía Solar</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/10 backdrop-blur-xl border-t border-white/20 rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.3)]">
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-cyan-400 bg-white/5 rounded-xl py-1 px-3 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="library_books" style="font-variation-settings: 'FILL' 1;">library_books</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Biblioteca</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Progreso</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Ajustes</span>
+</div>
+</nav>
+</body></html>

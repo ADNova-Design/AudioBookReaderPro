@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4edea3",
+                    "surface-container-lowest": "#0c0e14",
+                    "on-tertiary-container": "#76ffc2",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "tertiary-fixed": "#6ffbbe",
+                    "background": "#111319",
+                    "on-tertiary": "#003824",
+                    "inverse-surface": "#e2e2eb",
+                    "on-surface-variant": "#ccc3d8",
+                    "inverse-on-surface": "#2e3037",
+                    "on-primary": "#3f008e",
+                    "secondary-fixed-dim": "#4cd7f6",
+                    "on-surface": "#e2e2eb",
+                    "surface-container-low": "#191b22",
+                    "secondary-fixed": "#acedff",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "primary-fixed": "#eaddff",
+                    "on-secondary-fixed-variant": "#004e5c",
+                    "surface-tint": "#d2bbff",
+                    "on-tertiary-fixed": "#002113",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#03b5d3",
+                    "outline-variant": "#4a4455",
+                    "primary-container": "#7c3aed",
+                    "outline": "#958da1",
+                    "primary": "#d2bbff",
+                    "error-container": "#93000a",
+                    "surface-container-high": "#282a30",
+                    "surface-container": "#1e1f26",
+                    "surface-container-highest": "#33343b",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "on-secondary-fixed": "#001f26",
+                    "inverse-primary": "#732ee4",
+                    "primary-fixed-dim": "#d2bbff",
+                    "surface-bright": "#373940",
+                    "on-background": "#e2e2eb",
+                    "surface-variant": "#33343b",
+                    "on-primary-fixed": "#25005a",
+                    "on-error": "#690005",
+                    "secondary": "#4cd7f6",
+                    "surface-dim": "#111319",
+                    "tertiary-container": "#007650",
+                    "on-secondary-container": "#00424e",
+                    "surface": "#111319",
+                    "on-primary-container": "#ede0ff",
+                    "on-secondary": "#003640"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "margin": "20px",
+                    "gutter": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "lg": "24px",
+                    "2xl": "48px",
+                    "md": "16px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "label-mono": ["Space Grotesk"],
+                    "caption": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h1": ["Inter"],
+                    "h2": ["Inter"]
+            },
+            "fontSize": {
+                    "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.10);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.20);
+        }
+        .primary-gradient {
+            background: linear-gradient(45deg, #7c3aed, #4cd7f6);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-dim text-on-surface font-body-md overflow-hidden h-screen">
+<!-- Top App Bar (Maintains consistency with ecosystem) -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-slate-950/50 backdrop-blur-md border-b border-white/20 shadow-2xl shadow-black/50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-50" style="font-variation-settings: 'FILL' 1;">arrow_back</span>
+<h1 class="font-sans text-slate-50 font-bold tracking-tight text-xl font-black text-slate-50 tracking-tighter">AudioBook Pro</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-50 hover:bg-white/10 transition-colors p-2 rounded-full cursor-pointer">search</span>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-white/20">
+<img alt="Profile" data-alt="A professional high-resolution close-up portrait of a modern user with soft studio lighting. The aesthetic is clean and high-end, matching a premium digital sanctuary atmosphere. The background is a soft, out-of-focus violet gradient that complements the overall deep space and glassmorphism UI theme of the application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg_TgMMDs1KtGY94h-WYGLjyYChYgly77lwDl87gxAz_sD-sqyXknVdCXDXRj4nHznkWCNwvNddpeSfYuYBg_xRKxxqD39BZ2DnIsuUiUiw1Yoxxlkl3aRN8ZNZqXhEDo0ustzlMH7REYtHbol8JFdznZpEYNI9R63bPqbiroHmwnNYD72umRzaaPjsoRm8RDbWZBPtHPZ926VtoZtj2F_uvevk2AthBQpBY9HCkmyUP2I8GIuPCLazhvaajEU9jxd_IDg-gKMsORg"/>
+</div>
+</div>
+</header>
+<!-- Main Player Canvas (Background) -->
+<main class="h-full w-full pt-16 flex flex-col items-center justify-center px-margin bg-gradient-to-b from-surface-dim via-surface-container-low to-surface-dim">
+<!-- Book Cover Art -->
+<div class="relative w-72 h-72 mb-10 group">
+<div class="absolute inset-0 primary-gradient rounded-xl blur-2xl opacity-20 group-hover:opacity-40 transition-opacity"></div>
+<img class="w-full h-full object-cover rounded-xl shadow-2xl border border-white/10 relative z-10" data-alt="A cinematic book cover for a sci-fi novel titled 'Stellar Journey', featuring a glowing celestial nebula and a lone silhouette of a starship. The colors are deep violets and vibrant cyans, matching the app's primary palette. The lighting is ethereal and atmospheric, evoking a sense of wonder and immersive storytelling in a high-tech digital environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmZUY-GroJYbCT3P88gPfV58iEJwhzEcv7d_1pm6iumnvVIoiAFvGQSSnLtaTuK-ArHeSwT4QxZH0r0VuUYqCS-N3XWkuedLwNWv_EKJA9bMAtHbBf2SE-FOeAbVWlaoW0WrT-BlbS7ihn2JJrKGbLPCUOf5586pRQto7zVhoL700p6NSGajPuecOKt-knlA4y3cteLIezGgrN-WIxYAnCyBadAjFN1Uf94iPdRvrlFTiwDaVyyhfuOrbPV4pQN1mx86atOQn1US01"/>
+</div>
+<!-- Meta Info -->
+<div class="text-center mb-8">
+<h2 class="font-h1 text-h1 text-on-surface mb-1">Stellar Journey</h2>
+<p class="font-body-md text-on-surface-variant">Chapter 14: The Final Void</p>
+</div>
+<!-- Progress Bar -->
+<div class="w-full max-w-md mb-8">
+<div class="flex justify-between mb-2">
+<span class="font-label-mono text-label-mono text-secondary">24:15</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">42:00</span>
+</div>
+<div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full primary-gradient w-3/5 rounded-full relative">
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 bg-white rounded-full shadow-lg"></div>
+</div>
+</div>
+</div>
+<!-- Controls -->
+<div class="flex items-center gap-10">
+<span class="material-symbols-outlined text-3xl text-on-surface-variant active:scale-90 transition-transform">replay_10</span>
+<div class="w-20 h-20 primary-gradient rounded-full flex items-center justify-center shadow-lg shadow-violet-500/20 active:scale-95 transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-white text-5xl" style="font-variation-settings: 'FILL' 1;">pause</span>
+</div>
+<span class="material-symbols-outlined text-3xl text-on-surface-variant active:scale-90 transition-transform">forward_30</span>
+</div>
+</main>
+<!-- Side Overlay (Drawer) -->
+<div class="fixed inset-0 z-[60] flex justify-end">
+<!-- Backdrop Blur for content behind drawer -->
+<div class="absolute inset-0 bg-black/40 backdrop-blur-sm"></div>
+<!-- Drawer Content -->
+<aside class="glass-panel w-full max-w-sm h-full flex flex-col shadow-2xl relative z-10 border-l border-white/20">
+<!-- Drawer Header -->
+<div class="p-6 border-b border-white/10 flex items-center justify-between">
+<h3 class="font-h2 text-h2 text-primary">Opciones de Lectura</h3>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-on-surface">close</span>
+</button>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto custom-scrollbar p-6 space-y-8">
+<!-- Voice & Language -->
+<section>
+<label class="font-label-mono text-label-mono text-on-surface-variant mb-4 block uppercase">Configuración de Voz</label>
+<div class="glass-panel rounded-xl p-4 flex items-center justify-between hover:bg-white/5 transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">record_voice_over</span>
+<div>
+<p class="font-body-md text-on-surface">Voz &amp; Idioma</p>
+<p class="font-caption text-caption text-on-surface-variant">Helena (Premium) • Español</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+</div>
+</section>
+<!-- Speed Control -->
+<section>
+<div class="flex justify-between items-center mb-4">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase">Velocidad</label>
+<span class="font-label-mono text-secondary">1.25x</span>
+</div>
+<div class="px-2">
+<input class="w-full h-1.5 bg-white/10 rounded-lg appearance-none cursor-pointer accent-secondary" max="2" min="0.5" step="0.1" type="range" value="1.25"/>
+<div class="flex justify-between mt-2 font-label-mono text-[10px] text-on-surface-variant">
+<span>0.5x</span>
+<span>1.0x</span>
+<span>1.5x</span>
+<span>2.0x</span>
+</div>
+</div>
+</section>
+<!-- Visual Themes -->
+<section>
+<label class="font-label-mono text-label-mono text-on-surface-variant mb-4 block uppercase">Tema Visual</label>
+<div class="grid grid-cols-2 gap-2">
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg border border-white/20 bg-slate-900 text-on-surface text-sm">
+<div class="w-3 h-3 rounded-full bg-slate-950 border border-white/10"></div>
+                            Night
+                        </button>
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg border border-white/20 bg-[#F4ECD8] text-slate-900 text-sm">
+<div class="w-3 h-3 rounded-full bg-[#E5D7B7]"></div>
+                            Sepia
+                        </button>
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg border border-white/20 bg-black text-white text-sm">
+<div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                            High Contrast
+                        </button>
+<button class="flex items-center gap-2 px-3 py-2 rounded-lg border-2 border-primary bg-white/5 text-primary text-sm font-bold">
+<span class="material-symbols-outlined text-sm">palette</span>
+                            Custom
+                        </button>
+</div>
+</section>
+<!-- Sleep Timer -->
+<section>
+<label class="font-label-mono text-label-mono text-on-surface-variant mb-4 block uppercase">Sleep Timer</label>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full glass-panel text-caption text-on-surface hover:bg-white/20">5m</button>
+<button class="px-4 py-2 rounded-full glass-panel text-caption text-on-surface hover:bg-white/20">15m</button>
+<button class="px-4 py-2 rounded-full primary-gradient text-caption text-white font-bold">30m</button>
+<button class="px-4 py-2 rounded-full glass-panel text-caption text-on-surface hover:bg-white/20">60m</button>
+<button class="px-4 py-2 rounded-full glass-panel text-caption text-on-surface hover:bg-white/20">Fin Cap.</button>
+</div>
+</section>
+<!-- Search & Navigate -->
+<section class="space-y-4">
+<label class="font-label-mono text-label-mono text-on-surface-variant uppercase">Navegación</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg">search</span>
+<input class="w-full bg-white/5 border border-white/10 rounded-xl py-3 pl-10 pr-4 text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="Buscar en el texto..." type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex-1 relative">
+<input class="w-full bg-white/5 border border-white/10 rounded-xl py-3 px-4 text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary" placeholder="Ir a Página..." type="number"/>
+</div>
+<button class="w-12 h-12 rounded-xl glass-panel flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">subdirectory_arrow_right</span>
+</button>
+</div>
+</section>
+<!-- Notifications Toggle -->
+<section>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">notifications</span>
+<span class="font-body-md text-on-surface">Notificaciones</span>
+</div>
+<div class="w-12 h-6 bg-primary rounded-full relative p-1 cursor-pointer">
+<div class="absolute right-1 w-4 h-4 bg-white rounded-full"></div>
+</div>
+</div>
+</section>
+<!-- Book Details Link -->
+<section class="pb-8">
+<a class="flex items-center gap-3 text-secondary group" href="#">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">info</span>
+<span class="font-body-md font-bold underline decoration-secondary/30 underline-offset-4">Detalles del Libro</span>
+</a>
+</section>
+</div>
+<!-- Drawer Footer Branding -->
+<div class="p-6 border-t border-white/10 bg-white/5 flex items-center gap-2">
+<span class="font-label-mono text-[10px] text-on-surface-variant uppercase tracking-widest">AudioBook Reader Pro v2.4</span>
+</div>
+</aside>
+</div>
+<!-- Bottom Navigation Bar (Hidden in side menu view but exists in app shell) -->
+<nav class="fixed bottom-0 left-0 w-full z-40 flex justify-around items-center px-4 pb-6 pt-3 bg-white/10 backdrop-blur-xl border-t border-white/20 rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.3)]">
+<div class="flex flex-col items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">home</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">library_books</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Biblioteca</span>
+</div>
+<div class="flex flex-col items-center justify-center text-cyan-400 bg-white/5 rounded-xl py-1 px-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Progreso</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Ajustes</span>
+</div>
+</nav>
+</body></html>

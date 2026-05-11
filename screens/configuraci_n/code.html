@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4edea3",
+                    "surface-container-lowest": "#0c0e14",
+                    "on-tertiary-container": "#76ffc2",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "tertiary-fixed": "#6ffbbe",
+                    "background": "#111319",
+                    "on-tertiary": "#003824",
+                    "inverse-surface": "#e2e2eb",
+                    "on-surface-variant": "#ccc3d8",
+                    "inverse-on-surface": "#2e3037",
+                    "on-primary": "#3f008e",
+                    "secondary-fixed-dim": "#4cd7f6",
+                    "on-surface": "#e2e2eb",
+                    "surface-container-low": "#191b22",
+                    "secondary-fixed": "#acedff",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "primary-fixed": "#eaddff",
+                    "on-secondary-fixed-variant": "#004e5c",
+                    "surface-tint": "#d2bbff",
+                    "on-tertiary-fixed": "#002113",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#03b5d3",
+                    "outline-variant": "#4a4455",
+                    "primary-container": "#7c3aed",
+                    "outline": "#958da1",
+                    "primary": "#d2bbff",
+                    "error-container": "#93000a",
+                    "surface-container-high": "#282a30",
+                    "surface-container": "#1e1f26",
+                    "surface-container-highest": "#33343b",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "on-secondary-fixed": "#001f26",
+                    "inverse-primary": "#732ee4",
+                    "primary-fixed-dim": "#d2bbff",
+                    "surface-bright": "#373940",
+                    "on-background": "#e2e2eb",
+                    "surface-variant": "#33343b",
+                    "on-primary-fixed": "#25005a",
+                    "on-error": "#690005",
+                    "secondary": "#4cd7f6",
+                    "surface-dim": "#111319",
+                    "tertiary-container": "#007650",
+                    "on-secondary-container": "#00424e",
+                    "surface": "#111319",
+                    "on-primary-container": "#ede0ff",
+                    "on-secondary": "#003640"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "margin": "20px",
+                    "gutter": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "lg": "24px",
+                    "2xl": "48px",
+                    "md": "16px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "label-mono": ["Space Grotesk"],
+                    "caption": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h1": ["Inter"],
+                    "h2": ["Inter"]
+            },
+            "fontSize": {
+                    "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 700, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .gradient-button {
+            background: linear-gradient(45deg, #7c3aed, #03b5d3);
+        }
+        body {
+            background-color: #0F1117;
+            background-image: radial-gradient(circle at 50% 0%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
+                              radial-gradient(circle at 0% 100%, rgba(3, 181, 211, 0.1) 0%, transparent 40%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-slate-950/50 backdrop-blur-md border-b border-white/20 shadow-2xl shadow-black/50">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="User" data-alt="A professional studio portrait of a sophisticated tech-savvy user with soft cinematic lighting. The image maintains the brand's cool color palette with subtle violet and cyan rim lighting against a deep charcoal background. The composition is a close-up avatar style, conveying a premium and personalized user experience for a high-end application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXdRnKfXGmmAr4YmP56qruyZ9tSKxQvAiiuepwQd3LgeJ8rkbDNd-PP5ZroOWRYGyXYov7gDl_8wZTUyrCpG_3gIa1Opbj2xxrdnBQCMMfwiiBHs803m-DSGM6ao0UMjux7XrnbJR03loQToGN9OP5DEMw9cesCy4BaLKUGsVqFV35GKMCXcm20nCBDkX8uiDKmlBhcBCIKrqOo4FxvfV73Tr9B4fKa2tzkH7DsIaggzScJqe2MYeDs91if_FecgSn7yvtZ4hXGrOZ"/>
+</div>
+<h1 class="font-sans text-slate-50 font-bold tracking-tight text-xl font-black text-slate-50 tracking-tighter">AudioBook Pro</h1>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-violet-400 hover:bg-white/10 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<main class="pt-24 px-margin max-w-2xl mx-auto space-y-lg">
+<div class="flex flex-col gap-xs mb-lg">
+<h2 class="font-h1 text-h1 text-on-surface">Configuración</h2>
+<p class="font-body-md text-on-surface-variant">Personaliza tu experiencia de lectura inmersiva.</p>
+</div>
+<!-- Section: VOZ & LECTURA -->
+<section class="space-y-md">
+<div class="flex items-center gap-sm px-xs">
+<span class="material-symbols-outlined text-primary">record_voice_over</span>
+<h3 class="font-label-mono text-label-mono uppercase tracking-widest text-secondary">Voz &amp; Lectura</h3>
+</div>
+<div class="glass-panel rounded-xl p-md space-y-lg">
+<div class="flex flex-col gap-sm">
+<label class="font-label-mono text-caption text-on-surface-variant uppercase">Selección de Voz</label>
+<div class="relative">
+<select class="w-full bg-white/5 border border-white/10 rounded-lg py-3 px-4 text-on-surface appearance-none focus:outline-none focus:border-primary transition-colors">
+<option>Elena (Premium - Natural)</option>
+<option>Mateo (Deep Bass)</option>
+<option>Sofía (Soft Narrator)</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-3 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-mono text-caption text-on-surface-variant uppercase">Velocidad de Narración</label>
+<span class="font-label-mono text-secondary">1.25x</span>
+</div>
+<input class="w-full h-1.5 bg-white/10 rounded-full appearance-none accent-secondary cursor-pointer" max="3" min="0.5" step="0.25" type="range" value="1.25"/>
+</div>
+<div class="flex justify-between items-center py-xs">
+<div class="flex flex-col">
+<span class="font-body-md font-semibold">Pausa entre párrafos</span>
+<span class="text-caption text-on-surface-variant">Agrega silencios naturales entre bloques</span>
+</div>
+<button class="w-12 h-6 rounded-full bg-primary-container relative flex items-center px-1 transition-all">
+<div class="w-4 h-4 rounded-full bg-white ml-auto"></div>
+</button>
+</div>
+</div>
+</section>
+<!-- Section: VISUALIZACIÓN -->
+<section class="space-y-md">
+<div class="flex items-center gap-sm px-xs">
+<span class="material-symbols-outlined text-primary">palette</span>
+<h3 class="font-label-mono text-label-mono uppercase tracking-widest text-secondary">Visualización</h3>
+</div>
+<div class="glass-panel rounded-xl p-md space-y-lg">
+<div class="grid grid-cols-3 gap-sm">
+<button class="flex flex-col items-center gap-xs p-sm rounded-lg bg-white/10 border border-primary">
+<div class="w-full h-12 bg-slate-900 rounded-md border border-white/20"></div>
+<span class="text-caption">Oscuro</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm rounded-lg hover:bg-white/5 transition-colors">
+<div class="w-full h-12 bg-slate-50 rounded-md border border-white/10"></div>
+<span class="text-caption">Claro</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm rounded-lg hover:bg-white/5 transition-colors">
+<div class="w-full h-12 bg-[#F4ECD8] rounded-md border border-white/10"></div>
+<span class="text-caption">Sepia</span>
+</button>
+</div>
+<div class="flex justify-between items-center py-xs">
+<div class="flex flex-col">
+<span class="font-body-md font-semibold">Eye Care (Protección)</span>
+<span class="text-caption text-on-surface-variant">Filtro de luz azul automático</span>
+</div>
+<button class="w-12 h-6 rounded-full bg-white/10 relative flex items-center px-1 transition-all">
+<div class="w-4 h-4 rounded-full bg-white/40"></div>
+</button>
+</div>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-center">
+<label class="font-label-mono text-caption text-on-surface-variant uppercase">Tamaño de Fuente</label>
+<span class="font-label-mono text-secondary">18px</span>
+</div>
+<input class="w-full h-1.5 bg-white/10 rounded-full appearance-none accent-secondary cursor-pointer" max="32" min="12" step="2" type="range" value="18"/>
+</div>
+</div>
+</section>
+<!-- Section: NOTIFICACIONES -->
+<section class="space-y-md">
+<div class="flex items-center gap-sm px-xs">
+<span class="material-symbols-outlined text-primary">notifications</span>
+<h3 class="font-label-mono text-label-mono uppercase tracking-widest text-secondary">Notificaciones</h3>
+</div>
+<div class="glass-panel rounded-xl p-md space-y-md">
+<div class="flex justify-between items-center py-xs">
+<div class="flex flex-col">
+<span class="font-body-md font-semibold">Recordatorio Diario</span>
+<span class="text-caption text-on-surface-variant">Manten tu racha de lectura activa</span>
+</div>
+<button class="w-12 h-6 rounded-full bg-primary-container relative flex items-center px-1 transition-all">
+<div class="w-4 h-4 rounded-full bg-white ml-auto"></div>
+</button>
+</div>
+<div class="flex justify-between items-center py-xs border-t border-white/10 pt-md">
+<span class="font-body-md">Hora del recordatorio</span>
+<button class="bg-white/5 border border-white/10 px-4 py-2 rounded-lg font-label-mono text-secondary">
+                        20:30 PM
+                    </button>
+</div>
+</div>
+</section>
+<!-- Section: DATOS -->
+<section class="space-y-md">
+<div class="flex items-center gap-sm px-xs">
+<span class="material-symbols-outlined text-primary">cloud_sync</span>
+<h3 class="font-label-mono text-label-mono uppercase tracking-widest text-secondary">Datos</h3>
+</div>
+<div class="glass-panel rounded-xl p-md space-y-md">
+<div class="flex justify-between items-center py-xs">
+<div class="flex flex-col">
+<span class="font-body-md font-semibold">Sincronización en la nube</span>
+<span class="text-caption text-on-surface-variant">Progreso en todos tus dispositivos</span>
+</div>
+<button class="w-12 h-6 rounded-full bg-primary-container relative flex items-center px-1 transition-all">
+<div class="w-4 h-4 rounded-full bg-white ml-auto"></div>
+</button>
+</div>
+<div class="flex justify-between items-center py-xs border-t border-white/10 pt-md">
+<div class="flex flex-col">
+<span class="font-body-md">Última sincronización</span>
+<span class="font-label-mono text-xs text-on-surface-variant">Hoy, 14:45</span>
+</div>
+<button class="gradient-button text-white px-lg py-2 rounded-full font-label-mono text-xs uppercase tracking-tighter active:scale-95 transition-transform">
+                        Backup Ahora
+                    </button>
+</div>
+</div>
+</section>
+<!-- Section: SOBRE -->
+<section class="space-y-md pb-8">
+<div class="flex items-center gap-sm px-xs">
+<span class="material-symbols-outlined text-primary">info</span>
+<h3 class="font-label-mono text-label-mono uppercase tracking-widest text-secondary">Sobre</h3>
+</div>
+<div class="glass-panel rounded-xl overflow-hidden divide-y divide-white/10">
+<div class="p-md flex justify-between items-center">
+<span class="font-body-md">Versión</span>
+<span class="font-label-mono text-on-surface-variant">4.2.0 (Build 992)</span>
+</div>
+<a class="p-md flex justify-between items-center hover:bg-white/5 transition-colors group" href="#">
+<span class="font-body-md">Términos y Privacidad</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-1 transition-transform">chevron_right</span>
+</a>
+<a class="p-md flex justify-between items-center hover:bg-white/5 transition-colors group text-error" href="#">
+<span class="font-body-md">Cerrar Sesión</span>
+<span class="material-symbols-outlined">logout</span>
+</a>
+</div>
+<p class="text-center text-caption text-on-surface-variant mt-lg">
+                © 2024 AudioBook Pro. Todos los derechos reservados.
+            </p>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/10 backdrop-blur-xl border-t border-white/20 rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.3)]">
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Inicio</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="library_books">library_books</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Biblioteca</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Progreso</span>
+</button>
+<button class="flex flex-col items-center justify-center text-cyan-400 bg-white/5 rounded-xl py-1 px-3 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Ajustes</span>
+</button>
+</nav>
+</body></html>

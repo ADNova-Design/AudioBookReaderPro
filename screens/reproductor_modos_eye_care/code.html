@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4edea3",
+                    "surface-container-lowest": "#0c0e14",
+                    "on-tertiary-container": "#76ffc2",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "tertiary-fixed": "#6ffbbe",
+                    "background": "#111319",
+                    "on-tertiary": "#003824",
+                    "inverse-surface": "#e2e2eb",
+                    "on-surface-variant": "#ccc3d8",
+                    "inverse-on-surface": "#2e3037",
+                    "on-surface": "#e2e2eb",
+                    "surface-container-low": "#191b22",
+                    "secondary-fixed": "#acedff",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "primary-fixed": "#eaddff",
+                    "on-secondary-fixed-variant": "#004e5c",
+                    "surface-tint": "#d2bbff",
+                    "on-tertiary-fixed": "#002113",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#03b5d3",
+                    "outline-variant": "#4a4455",
+                    "primary-container": "#7c3aed",
+                    "outline": "#958da1",
+                    "primary": "#d2bbff",
+                    "error-container": "#93000a",
+                    "surface-container-high": "#282a30",
+                    "surface-container": "#1e1f26",
+                    "surface-container-highest": "#33343b",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "on-secondary-fixed": "#001f26",
+                    "inverse-primary": "#732ee4",
+                    "primary-fixed-dim": "#d2bbff",
+                    "surface-bright": "#373940",
+                    "on-background": "#e2e2eb",
+                    "surface-variant": "#33343b",
+                    "on-primary-fixed": "#25005a",
+                    "on-error": "#690005",
+                    "secondary": "#4cd7f6",
+                    "surface-dim": "#111319",
+                    "tertiary-container": "#007650",
+                    "on-secondary-container": "#00424e",
+                    "surface": "#111319",
+                    "on-primary-container": "#ede0ff",
+                    "on-secondary": "#003640"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "margin": "20px",
+                    "gutter": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "lg": "24px",
+                    "2xl": "48px",
+                    "md": "16px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "label-mono": ["Space Grotesk"],
+                    "caption": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h1": ["Inter"],
+                    "h2": ["Inter"]
+            },
+            "fontSize": {
+                    "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.10);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.20);
+        }
+        .primary-gradient {
+            background: linear-gradient(45deg, #d2bbff, #4cd7f6);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-slate-950/50 backdrop-blur-md border-b border-white/20 shadow-2xl shadow-black/50">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest border border-white/20 overflow-hidden">
+<img alt="Profile" data-alt="A professional studio portrait of a modern user with soft, directional lighting against a deep charcoal background. The image has a clean, high-end digital aesthetic that matches the AudioBook Pro interface. The person looks approachable and intelligent, embodying the persona of a tech-savvy bibliophile who values focus and high-quality digital experiences." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOO6m4FaHUzqCFUVM-w2PcfhGQgYVorWtUTw3FzmO1Bv2OzyNf0etnZ6n8-qNCqzyAx3hkTB0eMm6k1NEz79nE2eUkeqxjq30MJyZWAK9gY_xW4Y8yjJIWvQ46RlTvu6xvC3cdGCWC-dmaCqO4uQVzjTsCEEhbj5XkBKafdiy4oT4VTjhlh6PukEtY6xqI-h5HkaHVpTtRAowCDZ3FCfke-9Qm34wp4QOFNucd-BRrSzeyPUoOyGRypcnr4A_BKcsQs85BgHARvHta"/>
+</div>
+<h1 class="font-sans text-slate-50 font-bold tracking-tight text-xl font-black text-slate-50 tracking-tighter">AudioBook Pro</h1>
+</div>
+<button class="text-violet-400 hover:bg-white/10 transition-colors active:scale-95 duration-200 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</header>
+<main class="pt-24 px-margin max-w-4xl mx-auto">
+<!-- Section Header -->
+<div class="mb-lg">
+<h2 class="font-h1 text-h1 text-on-background mb-base">Modo Eye Care</h2>
+<p class="font-body-md text-on-surface-variant">Personaliza tu experiencia de lectura para reducir la fatiga visual.</p>
+</div>
+<!-- Eye Care Variants Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter mb-2xl">
+<!-- Night Mode -->
+<div class="glass-panel rounded-xl p-md flex flex-col gap-md transition-all duration-300 hover:bg-white/15">
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-primary uppercase">01 / Night Mode</span>
+<span class="material-symbols-outlined text-primary" data-icon="dark_mode">dark_mode</span>
+</div>
+<div class="bg-black rounded-lg p-lg h-40 flex flex-col justify-center border border-white/10">
+<p class="text-white font-serif leading-relaxed text-sm">
+                        "La oscuridad total elimina la luz azul, permitiendo que tu cerebro se prepare para el descanso mientras disfrutas de tus historias favoritas."
+                    </p>
+</div>
+<button class="w-full py-sm rounded-lg primary-gradient text-surface-container-lowest font-bold text-sm active:scale-95 transition-transform">
+                    Activar
+                </button>
+</div>
+<!-- Sepia Mode -->
+<div class="glass-panel rounded-xl p-md flex flex-col gap-md transition-all duration-300 hover:bg-white/15">
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-primary uppercase">02 / Sepia Mode</span>
+<span class="material-symbols-outlined text-primary" data-icon="auto_stories">auto_stories</span>
+</div>
+<div class="bg-[#F4ECD8] rounded-lg p-lg h-40 flex flex-col justify-center border border-black/5">
+<p class="text-[#433422] font-serif leading-relaxed text-sm">
+                        "El tono cálido emula el papel envejecido de los libros clásicos, reduciendo el contraste agresivo y suavizando la transición visual."
+                    </p>
+</div>
+<button class="w-full py-sm rounded-lg bg-white/10 text-on-surface border border-white/20 font-bold text-sm active:scale-95 transition-transform">
+                    Activar
+                </button>
+</div>
+<!-- High Contrast -->
+<div class="glass-panel rounded-xl p-md flex flex-col gap-md transition-all duration-300 hover:bg-white/15">
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-primary uppercase">03 / High Contrast</span>
+<span class="material-symbols-outlined text-primary" data-icon="visibility">visibility</span>
+</div>
+<div class="bg-black rounded-lg p-lg h-40 flex flex-col justify-center border-4 border-white">
+<p class="text-white font-bold leading-loose text-base tracking-wide">
+                        "MÁXIMA CLARIDAD. TEXTO RESALTADO CON BORDES DEFINIDOS Y ESPACIADO AMPLIADO PARA ACCESIBILIDAD."
+                    </p>
+</div>
+<button class="w-full py-sm rounded-lg bg-white/10 text-on-surface border border-white/20 font-bold text-sm active:scale-95 transition-transform">
+                    Activar
+                </button>
+</div>
+<!-- Custom Mode -->
+<div class="glass-panel rounded-xl p-md flex flex-col gap-md transition-all duration-300 hover:bg-white/15">
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-primary uppercase">04 / Custom</span>
+<span class="material-symbols-outlined text-primary" data-icon="palette">palette</span>
+</div>
+<div class="bg-[#0A192F] rounded-lg p-lg h-40 flex flex-col justify-center border border-[#4cd7f6]/30">
+<p class="text-[#4cd7f6] font-mono leading-relaxed text-sm">
+                        // Estilo personalizado: Dark Navy &amp; Cyan
+                        "Define tus propios colores de fondo y texto para una experiencia única que se adapte a tu entorno y estilo personal."
+                    </p>
+</div>
+<button class="w-full py-sm rounded-lg bg-white/10 text-on-surface border border-white/20 font-bold text-sm active:scale-95 transition-transform">
+                    Configurar
+                </button>
+</div>
+</div>
+<!-- Extra Controls (NavigationDrawer Logic) -->
+<div class="glass-panel rounded-2xl p-lg mb-xl">
+<h3 class="font-label-mono text-lg text-secondary mb-lg flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+                Opciones de Lectura
+            </h3>
+<div class="flex flex-wrap gap-md">
+<button class="flex items-center gap-3 px-lg py-md glass-panel rounded-xl hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="record_voice_over">record_voice_over</span>
+<span class="font-label-mono text-sm">Voz</span>
+</button>
+<button class="flex items-center gap-3 px-lg py-md glass-panel rounded-xl hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="speed">speed</span>
+<span class="font-label-mono text-sm">Velocidad</span>
+</button>
+<button class="flex items-center gap-3 px-lg py-md glass-panel rounded-xl hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="timer">timer</span>
+<span class="font-label-mono text-sm">Temporizador</span>
+</button>
+<button class="flex items-center gap-3 px-lg py-md bg-gradient-to-r from-violet-600/20 to-cyan-600/20 border-l-4 border-violet-500 rounded-xl transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="menu_book">menu_book</span>
+<span class="font-label-mono text-sm">Modo Lectura</span>
+</button>
+<button class="flex items-center gap-3 px-lg py-md glass-panel rounded-xl hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined text-primary" data-icon="bookmark">bookmark</span>
+<span class="font-label-mono text-sm">Marcadores</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/10 backdrop-blur-xl border-t border-white/20 rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.3)]">
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="library_books">library_books</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Biblioteca</span>
+</div>
+<div class="flex flex-col items-center justify-center text-cyan-400 bg-white/5 rounded-xl py-1 px-3 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="leaderboard" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Progreso</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Ajustes</span>
+</div>
+</nav>
+<!-- Background Decorative Elements -->
+<div class="fixed top-0 left-0 w-full h-full -z-10 pointer-events-none opacity-20">
+<div class="absolute top-[10%] left-[5%] w-64 h-64 bg-violet-600 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-[20%] right-[10%] w-96 h-96 bg-cyan-600 blur-[150px] rounded-full"></div>
+</div>
+</body></html>

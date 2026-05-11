@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#4edea3",
+                    "surface-container-lowest": "#0c0e14",
+                    "on-tertiary-container": "#76ffc2",
+                    "on-primary-fixed-variant": "#5a00c6",
+                    "tertiary-fixed": "#6ffbbe",
+                    "background": "#111319",
+                    "on-tertiary": "#003824",
+                    "inverse-surface": "#e2e2eb",
+                    "on-surface-variant": "#ccc3d8",
+                    "inverse-on-surface": "#2e3037",
+                    "on-primary": "#3f008e",
+                    "secondary-fixed-dim": "#4cd7f6",
+                    "on-surface": "#e2e2eb",
+                    "surface-container-low": "#191b22",
+                    "secondary-fixed": "#acedff",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "primary-fixed": "#eaddff",
+                    "on-secondary-fixed-variant": "#004e5c",
+                    "surface-tint": "#d2bbff",
+                    "on-tertiary-fixed": "#002113",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "secondary-container": "#03b5d3",
+                    "outline-variant": "#4a4455",
+                    "primary-container": "#7c3aed",
+                    "outline": "#958da1",
+                    "primary": "#d2bbff",
+                    "error-container": "#93000a",
+                    "surface-container-high": "#282a30",
+                    "surface-container": "#1e1f26",
+                    "surface-container-highest": "#33343b",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "on-secondary-fixed": "#001f26",
+                    "inverse-primary": "#732ee4",
+                    "primary-fixed-dim": "#d2bbff",
+                    "surface-bright": "#373940",
+                    "on-background": "#e2e2eb",
+                    "surface-variant": "#33343b",
+                    "on-primary-fixed": "#25005a",
+                    "on-error": "#690005",
+                    "secondary": "#4cd7f6",
+                    "surface-dim": "#111319",
+                    "tertiary-container": "#007650",
+                    "on-secondary-container": "#00424e",
+                    "surface": "#111319",
+                    "on-primary-container": "#ede0ff",
+                    "on-secondary": "#003640"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "32px",
+                    "margin": "20px",
+                    "gutter": "16px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "lg": "24px",
+                    "2xl": "48px",
+                    "md": "16px",
+                    "base": "4px"
+            },
+            "fontFamily": {
+                    "label-mono": ["Space Grotesk"],
+                    "caption": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "h1": ["Inter"],
+                    "h2": ["Inter"]
+            },
+            "fontSize": {
+                    "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                    "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 700, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.10);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.20);
+        }
+        .bg-brand-gradient {
+            background: linear-gradient(45deg, #7c3aed, #4cd7f6);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-white">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-5 h-16 bg-slate-950/50 backdrop-blur-md border-b border-white/20 shadow-2xl shadow-black/50">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container overflow-hidden border border-white/20">
+<img alt="User Profile" data-alt="A professional close-up portrait of a friendly young male character with dark hair and stylish glasses. The avatar is rendered in a clean, modern vector illustration style with a soft blue and purple background that complements a sleek tech-focused UI. The lighting is bright and inviting, maintaining a high-end digital sanctuary aesthetic consistent with a premium audiobook application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsBIWiuEhg5ct6zcLgPTInfDS0R6Lxbt78dfiU8pK9xk3yVQ7kSo_GLqyMqjI8k6-6dCZ5lTVEdsJiZUNXSSudapOqBSQMO_Zk51Fzkxtx7_EsFJ08mQyAWG64QOPjbDukr43EOP8D2fSlYCOYtdSVvpzyDchfqxIoH3FmKK9I7nq1DRnX1xGNj56hdvNNufp6LB5r2GEU2Z6wVJ1yE7obxWGqw92w3gaUF2jTXBoHYmzVxD9xwwfnOLRhzRx5BCnxGgj2UyemkDMV"/>
+</div>
+<span class="font-sans text-slate-50 font-bold tracking-tight text-xl font-black tracking-tighter">AudioBook Pro</span>
+</div>
+<div class="flex items-center gap-md">
+<div class="relative active:scale-95 duration-200 cursor-pointer">
+<span class="material-symbols-outlined text-slate-50">search</span>
+</div>
+<div class="relative active:scale-95 duration-200 cursor-pointer">
+<span class="material-symbols-outlined text-slate-50">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-secondary rounded-full animate-pulse"></span>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-margin max-w-lg mx-auto">
+<!-- Dynamic Greeting -->
+<section class="mb-lg">
+<h1 class="font-h1 text-h1 text-on-background">¡Buenas noches, Alex!</h1>
+<p class="font-body-md text-on-surface-variant">Es el momento perfecto para sumergirte en una historia.</p>
+</section>
+<!-- Featured Continuing Card -->
+<section class="mb-2xl">
+<div class="glass-panel rounded-xl p-md flex flex-col gap-md">
+<div class="flex gap-md">
+<div class="w-1/3 aspect-[2/3] rounded-lg overflow-hidden border border-white/20 shadow-lg">
+<img alt="Atomic Habits Cover" class="w-full h-full object-cover" data-alt="Close-up photography of the book cover for 'Atomic Habits' by James Clear, emphasizing the clean typography and iconic circular graphic elements. The lighting is dramatic and moody, casting soft shadows across the page texture to evoke a sense of late-night reading in a calm, modern environment. The color palette is focused on warm ambers and deep neutrals, fitting into the dark-mode aesthetic of a sophisticated literary app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQhdNRdhhhNu0GYKsuuEUFTbFjoaYBTcvOLyjPJTtZvvGka7YZ6VHK3p_8Q8sZHnvOerUrDuSAIYMePL2SMuBWtYVmOkBsALp7HyevZF_V-DQEjn_YKCQBI-hFigxlmI8MhpL-fG_gFzM5E8rWIkSLcOH-u_apjOlUYClnwFYtPavWV6Jfdvi9n1ViR4ceNri96lBwVwPwSyvkpR5wL6cYkoc5wYB8NEsLxBLuIAhsi9C4goOo7ZOw1gvDC4E1bIeEKfiBemSRSK92"/>
+</div>
+<div class="flex-1 flex flex-col justify-between py-xs">
+<div>
+<span class="font-label-mono text-label-mono text-secondary mb-xs block">CONTINUAR LEYENDO</span>
+<h2 class="font-h2 text-h2 text-on-surface leading-tight">Atomic Habits</h2>
+<p class="font-body-md text-on-surface-variant">James Clear</p>
+</div>
+<div class="mt-md">
+<div class="flex justify-between items-end mb-xs">
+<span class="font-label-mono text-label-mono text-on-surface">Capítulo 04</span>
+<span class="font-label-mono text-label-mono text-tertiary">45%</span>
+</div>
+<div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
+<div class="h-full bg-brand-gradient w-[45%]"></div>
+</div>
+</div>
+</div>
+</div>
+<button class="bg-brand-gradient text-white font-bold py-md px-lg rounded-lg flex items-center justify-center gap-sm active:scale-[0.98] transition-transform shadow-xl">
+<span class="material-symbols-outlined">play_arrow</span>
+                    Retomar lectura
+                </button>
+</div>
+</section>
+<!-- Achievements Widget -->
+<section class="mb-2xl">
+<div class="glass-panel rounded-xl p-md">
+<div class="flex justify-between items-center mb-md">
+<h3 class="font-h2 text-body-lg font-bold text-on-surface">Logros del mes</h3>
+<span class="material-symbols-outlined text-secondary">insights</span>
+</div>
+<div class="grid grid-cols-3 gap-sm mb-lg">
+<div class="flex flex-col items-center p-sm bg-white/5 rounded-lg border border-white/10">
+<span class="font-label-mono text-xl text-primary font-bold">12</span>
+<span class="font-caption text-caption text-on-surface-variant text-center">Sesiones</span>
+</div>
+<div class="flex flex-col items-center p-sm bg-white/5 rounded-lg border border-white/10">
+<span class="font-label-mono text-xl text-secondary font-bold">24h</span>
+<span class="font-caption text-caption text-on-surface-variant text-center">Escuchado</span>
+</div>
+<div class="flex flex-col items-center p-sm bg-white/5 rounded-lg border border-white/10">
+<span class="font-label-mono text-xl text-tertiary font-bold">03</span>
+<span class="font-caption text-caption text-on-surface-variant text-center">En curso</span>
+</div>
+</div>
+<a class="font-label-mono text-label-mono text-secondary flex items-center justify-center gap-xs hover:underline" href="#">
+                    Ver estadísticas completas
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</section>
+<!-- Horizontal Scroll Section -->
+<section class="mb-lg overflow-hidden">
+<div class="flex justify-between items-end mb-md px-xs">
+<h3 class="font-h2 text-body-lg font-bold text-on-surface">Últimos libros</h3>
+<span class="font-label-mono text-caption text-primary cursor-pointer hover:text-secondary transition-colors">VER TODOS</span>
+</div>
+<div class="flex gap-md overflow-x-auto custom-scrollbar -mx-margin px-margin pb-xs">
+<!-- Book Item 1 -->
+<div class="min-w-[140px] flex flex-col gap-sm">
+<div class="aspect-[2/3] rounded-xl glass-panel overflow-hidden p-1">
+<div class="w-full h-full rounded-lg overflow-hidden relative">
+<img alt="Book cover" class="w-full h-full object-cover" data-alt="A minimalist book cover for a modern novel, featuring a stylized landscape in muted tones of dusk blue and soft violet. The lighting is cinematic, highlighting the fine texture of the cover material against a background that suggests a high-end, contemporary workspace. The visual style is ethereal and calm, aligning with the immersive reading focus of a premium audiobook interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY6lzi45AGwH_NQp2W0KYhK5T9BpoGsrbZPDm9qPTngvoZXCzUdeAjetcOHZ_9cUdF0_67jyyh_VZRofI3AzlQzKHMoOGN8rs0SKD6WafhqsgOQ1puD8THSOkqzxW-OGHgjLBXi7KSaNMxp1cDVRg_0OJ09oz7x_wYhtfvzBeWFjNpZuMtoXBpy9jMDgwwVRNxVR-Aw6i91mSjEenNz-RXTof6_-SObcd7i1l33BpcWdpUEEhCLnnknWo-CsbZhVGFK7hj7PyJGAD6"/>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-white/20">
+<div class="h-full bg-secondary w-3/4"></div>
+</div>
+</div>
+</div>
+<p class="font-body-md text-sm font-semibold truncate text-on-surface">The Alchemist</p>
+<p class="font-caption text-[10px] text-on-surface-variant uppercase tracking-widest">75% Completado</p>
+</div>
+<!-- Book Item 2 -->
+<div class="min-w-[140px] flex flex-col gap-sm">
+<div class="aspect-[2/3] rounded-xl glass-panel overflow-hidden p-1">
+<div class="w-full h-full rounded-lg overflow-hidden relative">
+<img alt="Book cover" class="w-full h-full object-cover" data-alt="A striking book cover with bold typography and abstract geometric patterns in neon cyan and deep space black. The composition is dynamic and tech-forward, reflecting a fast-paced non-fiction or sci-fi theme. The lighting accentuates the sharp edges and saturated colors, perfectly fitting the futuristic glassmorphism style of the application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiN7WTbpCUT81JcrR-EX7tIYYflj5VS8q-y5STn3OwNBgjWvofrF_A1vy6F3fKbMQ4ZM--ia6Yq8YJeLGaL9Rbwh2dmJp-u6F_JxstntvypAEbKLpgEWwMXIDOHUvOsUAJUiaiEQnCoEVhHLBmuav7FA003Q0CH7YE-bHzVd0gMmRjQ4cmOZu2IQfX4eX6cH13UwpPb8-KA4OtaxacH8fNH-n2pcCk3JmjEsfdxU_v_REDO4pGBNyhzvIg9CQZ379l9gUTbJ09aFQX"/>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-white/20">
+<div class="h-full bg-secondary w-1/4"></div>
+</div>
+</div>
+</div>
+<p class="font-body-md text-sm font-semibold truncate text-on-surface">Deep Work</p>
+<p class="font-caption text-[10px] text-on-surface-variant uppercase tracking-widest">25% Completado</p>
+</div>
+<!-- Book Item 3 -->
+<div class="min-w-[140px] flex flex-col gap-sm">
+<div class="aspect-[2/3] rounded-xl glass-panel overflow-hidden p-1">
+<div class="w-full h-full rounded-lg overflow-hidden relative">
+<img alt="Book cover" class="w-full h-full object-cover" data-alt="A classic book cover aesthetic reimagined for a modern digital player, featuring elegant serif typography and an organic, watercolor illustration of a tranquil forest. The colors are dominated by earthy greens and misty greys, creating a serene and sophisticated mood. The overall lighting is soft and diffused, suggesting a peaceful sanctuary for literary escapism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_yqUU-8Zn54np0ePg3-YAsuSypjXPJjSWaC6Rbq5Ow2ovXtj41H52LG9EYVR0N4Kya7j2Zj7Exa9eUoRmGsgrCf8xHDpMhR-lkkOR1cGfp3Ws7RBBVQb065BET3TJ4i22Vz1WKkU4bh3btM7R1WUMT4rdFa3e-1h1u-7RWSoFAfBsI95GhZOCZlU_TSu6dZTq7EzFMRfSEr1eQz8qw74gBOb1P2UjR2X2zDmCPjoA3UDMGjCoiFG-oSoiYItkOawXr82sio6aUQfI"/>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-white/20">
+<div class="h-full bg-secondary w-1/2"></div>
+</div>
+</div>
+</div>
+<p class="font-body-md text-sm font-semibold truncate text-on-surface">Sapiens</p>
+<p class="font-caption text-[10px] text-on-surface-variant uppercase tracking-widest">50% Completado</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-28 right-6 w-14 h-14 bg-brand-gradient rounded-full shadow-[0_8px_32px_rgba(124,58,237,0.4)] flex items-center justify-center text-white active:scale-90 transition-transform duration-150 z-50">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 bg-white/10 backdrop-blur-xl border-t border-white/20 rounded-t-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.3)]">
+<a class="flex flex-col items-center justify-center text-cyan-400 bg-white/5 rounded-xl py-1 px-3 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">library_books</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Biblioteca</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Progreso</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 hover:text-slate-200 active:scale-90 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-sans text-[10px] font-bold uppercase tracking-widest mt-1">Ajustes</span>
+</a>
+</nav>
+</body></html>

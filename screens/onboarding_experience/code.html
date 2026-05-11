@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#4edea3",
+                        "surface-container-lowest": "#0c0e14",
+                        "on-tertiary-container": "#76ffc2",
+                        "on-primary-fixed-variant": "#5a00c6",
+                        "tertiary-fixed": "#6ffbbe",
+                        "background": "#111319",
+                        "on-tertiary": "#003824",
+                        "inverse-surface": "#e2e2eb",
+                        "on-surface-variant": "#ccc3d8",
+                        "inverse-on-surface": "#2e3037",
+                        "on-primary": "#3f008e",
+                        "secondary-fixed-dim": "#4cd7f6",
+                        "on-surface": "#e2e2eb",
+                        "surface-container-low": "#191b22",
+                        "secondary-fixed": "#acedff",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "primary-fixed": "#eaddff",
+                        "on-secondary-fixed-variant": "#004e5c",
+                        "surface-tint": "#d2bbff",
+                        "on-tertiary-fixed": "#002113",
+                        "on-error-container": "#ffdad6",
+                        "error": "#ffb4ab",
+                        "secondary-container": "#03b5d3",
+                        "outline-variant": "#4a4455",
+                        "primary-container": "#7c3aed",
+                        "outline": "#958da1",
+                        "primary": "#d2bbff",
+                        "error-container": "#93000a",
+                        "surface-container-high": "#282a30",
+                        "surface-container": "#1e1f26",
+                        "surface-container-highest": "#33343b",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-secondary-fixed": "#001f26",
+                        "inverse-primary": "#732ee4",
+                        "primary-fixed-dim": "#d2bbff",
+                        "surface-bright": "#373940",
+                        "on-background": "#e2e2eb",
+                        "surface-variant": "#33343b",
+                        "on-primary-fixed": "#25005a",
+                        "on-error": "#690005",
+                        "secondary": "#4cd7f6",
+                        "surface-dim": "#111319",
+                        "tertiary-container": "#007650",
+                        "on-secondary-container": "#00424e",
+                        "surface": "#111319",
+                        "on-primary-container": "#ede0ff",
+                        "on-secondary": "#003640"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "32px",
+                        "margin": "20px",
+                        "gutter": "16px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "2xl": "48px",
+                        "md": "16px",
+                        "base": "4px"
+                    },
+                    "fontFamily": {
+                        "label-mono": ["Space Grotesk"],
+                        "caption": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "h1": ["Inter"],
+                        "h2": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-mono": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "h2": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen overflow-hidden">
+<!-- Top Branding Anchor -->
+<header class="fixed top-0 w-full z-50 flex justify-center items-center h-16 bg-transparent">
+<h1 class="text-xl font-black text-on-surface tracking-tighter">AudioBook Pro</h1>
+</header>
+<!-- Main Carousel Container -->
+<main class="flex overflow-x-auto snap-x snap-mandatory h-screen hide-scrollbar">
+<!-- Screen 1: Lee mientras trabajas -->
+<section class="min-w-full h-full snap-start flex flex-col items-center justify-center px-margin relative overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(124,58,237,0.15),transparent_50%)]"></div>
+<div class="z-10 w-full max-w-md flex flex-col items-center">
+<div class="w-full aspect-square mb-xl glass-panel rounded-3xl p-lg flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover rounded-2xl" data-alt="A modern minimalist 3D digital illustration of a professional workspace with floating books and a high-tech audio headset. The color scheme is dominated by deep violets and electric cyans on a dark background, reflecting a sleek tech-forward aesthetic. Ethereal light rays pierce through a glassmorphic frame, creating a sense of professional calm and productivity. The mood is sophisticated and focused, designed for power users." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyCuUvKcfyQRBBdL6R2ntTNuOFMA0gM6R4_E0QO147JhhfkZaX4Zv6BIOAIyCAUOjqr0eEtYAJBMwwZGEK1wkSYHO-94raNvuVEfi1zK2r5A0xfyyuy6PACvugEOCBy18DGh_lu7JtpL6V3v6e5qo9-zUR8rGya-8cd4XeDwE5AYPq88bBcl1M6e_CmfcwRlzyjofPdu4SZlbefguT9y1-buAlWcJ_5ZjUYz1ypDPn8yrGjW-8_O8oBtIsKOFep9vHVQv6iAEyIfFR"/>
+</div>
+<div class="text-center space-y-md">
+<h2 class="font-h1 text-h1 text-on-surface">Lee mientras trabajas</h2>
+<p class="font-body-md text-on-surface-variant max-w-[280px] mx-auto">Convierte tus PDFs y libros en audiolibros profesionales</p>
+</div>
+</div>
+</section>
+<!-- Screen 2: Mantén la concentración -->
+<section class="min-w-full h-full snap-start flex flex-col items-center justify-center px-margin relative overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(3,181,211,0.15),transparent_50%)]"></div>
+<div class="z-10 w-full max-w-md flex flex-col items-center">
+<div class="w-full aspect-square mb-xl glass-panel rounded-3xl p-lg flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover rounded-2xl" data-alt="A cinematic 3D digital artwork of a user interface glowing in a dark room with soft cyan and violet light pulses. The focus is on intuitive floating playback controls and wave-like audio patterns that evoke a sense of deep concentration and eye comfort. The visual style is premium glassmorphism with high-end textures and soft-focus backgrounds. A futuristic reading environment that feels calm, modern, and highly functional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrhh0AzwgNBOuq8h3bQHMiDQJ6f7dcWEwLKcs8s9UNjHZVgIV4SKUfaMAF3bWgX5GA6XgZyrYsSWdyKJBkoNRlVwEXq1hgXQnBRnycoXxFQSXb8YZYq39T1qaeDLF2aH_2ZoCaiTHNJB-vDdmdlqFfm8VNBK2gT6ok9aG03nAQEToS5C0T_tS5GS-QWu5FAEIoRN3o4aJKXs5to8Z-K5lFfvE_ceTbsWUbTF741OYlEgtj4OO_X6mFNkqTQVO5xEshR1Pkv2vR5u6E"/>
+</div>
+<div class="text-center space-y-md">
+<h2 class="font-h1 text-h1 text-on-surface">Mantén la concentración</h2>
+<p class="font-body-md text-on-surface-variant max-w-[300px] mx-auto">Controles intuitivos y protección visual para lecturas prolongadas</p>
+</div>
+</div>
+</section>
+<!-- Screen 3: Logra tus objetivos -->
+<section class="min-w-full h-full snap-start flex flex-col items-center justify-center px-margin relative overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(78,222,163,0.1),transparent_70%)]"></div>
+<div class="z-10 w-full max-w-md flex flex-col items-center">
+<div class="w-full aspect-square mb-xl glass-panel rounded-3xl p-lg flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover rounded-2xl" data-alt="A sophisticated data visualization dashboard depicted in a dark-mode 3D digital style. Vibrant charts and glowing progress rings in cyan and tertiary green rise from a translucent glass surface. The scene captures the feeling of accomplishment and gamified success with abstract medals floating in the background. Lighting is high-contrast and dramatic, emphasizing a premium digital sanctuary for bibliophiles tracking their reading goals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmvwmmC7RpGHe4-w3fD77AKBIIz2zKRASFSXmGn_bR-wMF7WF43o_300DGOot-IppA4WIKfpgnnbbKmR57G8p24W5di2l3mXklJH7a8nPKo8ZSoZ5R030IWJFqJTZbl_xCt0VwcrSvxaDcgCDOAyIHRu-Q5LrZ86Xt9M-6uvEgz_ilOKRuoyK6yQP9XAWa-dkoY1YJzku1rJu6oIBwAy5GZ8HdweGsVr0jtoNkrZwJSmsZOtAZcZyhN4yStTBPcJP68vdfbgf_BJIs"/>
+</div>
+<div class="text-center space-y-md mb-2xl">
+<h2 class="font-h1 text-h1 text-on-surface">Logra tus objetivos</h2>
+<p class="font-body-md text-on-surface-variant max-w-[280px] mx-auto">Gamificación y estadísticas que te mantienen motivado</p>
+</div>
+<button class="w-full h-14 bg-gradient-to-r from-primary-container to-secondary-container rounded-xl font-body-lg font-bold text-white shadow-lg active:scale-95 transition-all duration-200">
+                    Comenzar
+                </button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation & Pagination -->
+<div class="fixed bottom-0 left-0 w-full p-lg z-50 flex flex-col items-center pointer-events-none">
+<!-- Pagination Dots -->
+<div class="flex gap-2 mb-md pointer-events-auto">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<div class="w-2 h-2 rounded-full bg-white/20"></div>
+<div class="w-2 h-2 rounded-full bg-white/20"></div>
+</div>
+<!-- Background decorative fade for bottom area -->
+<div class="absolute inset-0 h-40 bg-gradient-to-t from-background to-transparent -z-10"></div>
+</div>
+</body></html>
